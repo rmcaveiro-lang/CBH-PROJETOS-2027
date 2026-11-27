@@ -100,7 +100,7 @@ p{margin:0 0 1em}
 </section>
 
 <section class="mod" id="salto" aria-label="Salto">
-  <video class="mv" src="salto/assets/hero-indoor.mp4" poster="salto/assets/hero-indoor-poster.jpg" muted loop playsinline preload="none" aria-hidden="true"></video>
+  <video class="mv" src="salto/assets/hero-indoor.mp4" poster="salto/assets/hero-indoor-poster.jpg" muted loop playsinline autoplay preload="auto" aria-hidden="true"></video>
   <span class="cap">36º JHSF Indoor · registro real</span>
   <div class="wrap mc">
     <span class="num">01 / 07 · Modalidade olímpica · Projeto comercial 2027</span>
@@ -198,6 +198,10 @@ p{margin:0 0 1em}
  const reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
  const mods=[...document.querySelectorAll(".mod")];
  const vids=mods.map(m=>m.querySelector("video"));
+ if(matchMedia("(max-width: 820px)").matches||(navigator.connection&&navigator.connection.saveData)){vids.forEach(v=>v.src=v.getAttribute("src").replace(/\.mp4$/,"-m.mp4"))}
+ vids.forEach(v=>v.addEventListener("ended",()=>{v.currentTime=0;v.play().catch(()=>{})}));
+ function kick(){if(reduce)return;mods.forEach((m,i)=>{const r=m.getBoundingClientRect();if(r.top<innerHeight*.55&&r.bottom>innerHeight*.45&&vids[i].paused){vids[i].preload="auto";vids[i].play().catch(()=>{})}})}
+ ["touchstart","pointerdown","keydown"].forEach(e=>addEventListener(e,kick,{passive:true}));addEventListener("scroll",kick,{passive:true});
  const dots=[...document.querySelectorAll(".dots a")],nav=[...document.querySelectorAll(".topnav a")],dw=document.querySelector(".dots");
  function setOn(id){[...dots,...nav].forEach(a=>a.classList.toggle("on",a.getAttribute("href")==="#"+id))}
  if("IntersectionObserver" in window){
