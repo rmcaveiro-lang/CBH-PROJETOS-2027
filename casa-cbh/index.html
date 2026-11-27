@@ -1,0 +1,912 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Casa CBH 2027 · CBH</title>
+<meta name="description" content="Projeto comercial da Casa CBH, sede própria da Confederação Brasileira de Hipismo em Indaiatuba (SP), para 2027: naming rights, picadeiro coberto, Prêmio Hipismo Brasil, temporada de eventos, hospitalidade e grandes eventos hospedados.">
+<meta property="og:title" content="Casa CBH 2027 · CBH">
+<meta property="og:description" content="Onde o hipismo brasileiro treina, compete e celebra os seus campeões?">
+<meta property="og:image" content="assets/hero-cc-poster.jpg">
+<link rel="icon" href="assets/cbh-logo-verde.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..800&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+:root{
+  --bg:#F2F3F1;--surface:#E6E9E6;--card:#FBFBFA;--ink:#16191A;--muted:#5B6260;--line:#CDD2CF;
+  --green:#0E5241;--accent:#1B6B50;--accent-lt:#9FD0B6;--gold:#D9BC82;--gold-dk:#8C6A2F;
+  --night:#121716;--night-2:#1B2421;--nline:#2E3836;
+  --f-display:"Archivo","Helvetica Neue",Arial,sans-serif;--f-mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+  --gut:clamp(18px,5vw,72px);--ease:cubic-bezier(.16,1,.3,1);--max:1280px;
+  --p1:#D9BC82;--p2:#6FC29A;--p3:#9DBBE6;--p4:#E59866;--p5:#C9A7E8;--p6:#E3D94F;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--f-display);font-size:17px;line-height:1.55}
+img{max-width:100%;display:block}
+a{color:inherit}
+button{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 var(--gut)}
+.mono{font-family:var(--f-mono);font-size:11.5px;letter-spacing:.1em;text-transform:uppercase}
+.tag{font-family:var(--f-mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);display:inline-block}
+.dark .tag{color:var(--gold)}
+h1,h2,h3{margin:0;font-weight:760;font-variation-settings:"wdth" 118;text-transform:uppercase;line-height:.98;letter-spacing:-.005em}
+.h1{font-size:clamp(46px,7vw,112px)}
+.h2{font-size:clamp(32px,4.6vw,64px)}
+.h3{font-size:clamp(18px,1.6vw,22px);line-height:1.15}
+p{margin:0 0 1em}
+.lead{font-size:clamp(19px,1.7vw,23px);line-height:1.45;max-width:58ch}
+.body{color:var(--muted);max-width:60ch}
+.dark .body{color:#B9C1BD}
+.note{font-family:var(--f-mono);font-size:11.5px;line-height:1.65;color:var(--muted);letter-spacing:.02em;margin-top:24px;max-width:110ch}
+.dark .note{color:#8E9894}
+section{padding:clamp(72px,10vw,140px) 0;position:relative}
+.dark{background:var(--night);color:#EEF1EF}
+.head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,72px);align-items:end;margin-bottom:clamp(36px,5vw,64px)}
+.head .stack{display:flex;flex-direction:column;gap:18px}
+@media(max-width:900px){.head{grid-template-columns:1fr}}
+.cap{position:absolute;right:12px;bottom:12px;z-index:3;font-family:var(--f-mono);font-size:10.5px;letter-spacing:.06em;background:rgba(18,23,22,.72);color:#E6E9E6;padding:5px 8px}
+.rv{transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.rv.pre{opacity:0;transform:translateY(24px)}
+
+.hub{font-family:var(--f-mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;color:#fff;border:1px solid rgba(255,255,255,.45);padding:7px 12px;white-space:nowrap;margin-left:28px}.hub:hover{background:rgba(255,255,255,.12)}.top .wrap>nav{margin-left:auto}@media(max-width:1280px){.topnav{gap:16px}}
+.reel-row{scrollbar-width:none;-ms-overflow-style:none}.reel-row::-webkit-scrollbar{display:none}
+/* topo */
+.top{position:fixed;inset:0 0 auto 0;z-index:40;background:var(--green);color:#fff;transition:box-shadow .3s}
+.top.scrolled{box-shadow:0 10px 30px -18px rgba(0,0,0,.5)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.brand{display:flex;align-items:center;gap:14px;text-decoration:none}
+.brand img{height:34px;width:auto}
+.brand span{font-weight:800;font-variation-settings:"wdth" 125;letter-spacing:.14em;font-size:13px;color:var(--gold);border-left:1px solid rgba(255,255,255,.3);padding-left:14px;line-height:1.05}
+.topnav{display:flex;gap:24px}
+.topnav a{font-family:var(--f-mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;color:rgba(255,255,255,.72)}
+.topnav a:hover,.topnav a.on{color:#fff}
+@media(max-width:980px){.topnav{display:none}}
+
+/* capa */
+.cover{padding:0;background:var(--night);color:#F2F3F1}
+.cv-bg{position:relative;margin-top:64px;height:min(calc(100vw / 1.85),calc(100svh - 64px));min-height:420px;overflow:hidden}
+.cv-bg img,.cv-bg video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+.snd{position:absolute;left:var(--gut);bottom:16px;z-index:3;all:unset;cursor:pointer;position:absolute;left:var(--gut);bottom:16px;z-index:3;font-family:var(--f-mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:#F2F3F1;border:1px solid rgba(242,243,241,.6);padding:8px 12px;background:rgba(18,23,22,.45)}
+.snd:hover{background:rgba(18,23,22,.75)}
+.cv-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(18,23,22,.25) 0%,rgba(18,23,22,0) 20%,rgba(18,23,22,0) 72%,#121716 100%)}
+@media(max-width:700px){.cv-bg{height:62vw;min-height:0}}
+.cv-copy{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(24px,4vw,72px);padding-top:clamp(28px,3vw,44px);padding-bottom:clamp(48px,6vw,88px);align-items:start}
+.cv-copy .h1{font-size:clamp(64px,10.4vw,132px);line-height:.9}
+.cv-copy .h1 small{display:block;font-size:clamp(20px,2.6vw,40px);line-height:1;letter-spacing:.06em;color:var(--gold);margin-bottom:.35em}
+.cv-q{font-weight:300;font-variation-settings:"wdth" 100;font-size:clamp(24px,2.4vw,34px);line-height:1.2;color:#F2F3F1;margin:0 0 18px;text-transform:none}
+.cv-copy .lead{color:#C9D0CC}
+@media(max-width:900px){.cv-copy{grid-template-columns:1fr}}
+.stats{background:var(--night);color:#F2F3F1;border-top:1px solid var(--nline)}
+.stats .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.stats .wrap>div{padding:26px 22px 30px 0;display:flex;flex-direction:column;gap:6px}
+.stats .wrap>div+div{padding-left:22px;border-left:1px solid var(--nline)}
+.stats b{font-weight:300;font-size:clamp(34px,3.6vw,54px);line-height:1;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.stats span{font-family:var(--f-mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:#A3ACA8}
+@media(max-width:760px){.stats .wrap{grid-template-columns:1fr 1fr}.stats .wrap>div:nth-child(3){border-left:0;padding-left:0}.stats .wrap>div:nth-child(n+3){border-top:1px solid var(--nline)}}
+
+/* jornada */
+.story{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,72px);align-items:center}
+.story figure{margin:0;position:relative;aspect-ratio:4/5;overflow:hidden}
+.story figure img{width:100%;height:100%;object-fit:cover;object-position:50% 25%}
+.story .lead{color:#E3E8E5;margin-top:22px}
+@media(max-width:900px){.story{grid-template-columns:1fr}.story figure{aspect-ratio:4/3}}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:2px solid #EEF1EF;margin-top:clamp(48px,6vw,80px)}
+.steps>div{padding:22px 24px 6px 0;display:flex;flex-direction:column;gap:10px}
+.steps>div+div{padding-left:24px;border-left:1px solid var(--nline)}
+.steps .k{font-family:var(--f-mono);font-size:12px;color:var(--gold)}
+.steps b{font-weight:760;font-variation-settings:"wdth" 120;text-transform:uppercase;font-size:clamp(20px,2vw,28px);line-height:1}
+.steps p{margin:0;color:#B9C1BD;font-size:15px}
+.steps .pp{display:flex;gap:6px;flex-wrap:wrap;margin-top:4px}
+.chip{font-family:var(--f-mono);font-size:10.5px;letter-spacing:.06em;text-transform:uppercase;padding:5px 8px;border:1px solid currentColor;display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
+.chip i{width:8px;height:8px;border-radius:50%;background:var(--c)}
+@media(max-width:820px){.steps{grid-template-columns:1fr}.steps>div,.steps>div+div{padding:20px 0;border-left:0;border-bottom:1px solid var(--nline)}}
+
+/* digital */
+.digi{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:clamp(24px,4vw,72px);align-items:center}
+.nums{display:grid;grid-template-columns:1fr 1fr;border-top:2px solid var(--ink);margin-top:28px}
+.nums>div{padding:18px 0;border-bottom:1px solid var(--line);display:flex;flex-direction:column;gap:4px}
+.nums>div:nth-child(odd){padding-right:20px}.nums>div:nth-child(even){padding-left:20px;border-left:1px solid var(--line)}
+.nums b{font-weight:300;font-size:clamp(32px,3.2vw,48px);line-height:1;letter-spacing:-.02em}
+.phone{display:block;justify-self:center;width:min(300px,80%);aspect-ratio:9/18.5;border-radius:38px;background:#0d0f10;padding:10px;box-shadow:0 30px 60px -30px rgba(0,0,0,.5)}
+.phone img{width:100%;height:100%;object-fit:cover;object-position:top;border-radius:30px}
+@media(max-width:900px){.digi{grid-template-columns:1fr}}
+.reels{margin-top:clamp(48px,6vw,80px)}
+.ev-tabs{display:flex;border-bottom:1px solid var(--line);margin:14px 0 20px;overflow-x:auto;scrollbar-width:none}
+.ev-tab{all:unset;cursor:pointer;flex:0 0 auto;padding:10px 22px 12px 0;margin-right:4px;color:var(--muted);box-shadow:inset 0 -3px 0 transparent}
+.ev-tab b{display:block;font-weight:720;font-variation-settings:"wdth" 118;text-transform:uppercase;font-size:clamp(14px,1.25vw,17px)}
+.ev-tab small{display:block;font-family:var(--f-mono);font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;margin-top:4px}
+.ev-tab[aria-selected="true"]{color:var(--ink);box-shadow:inset 0 -3px 0 var(--accent)}
+.ev-tab:focus-visible{outline:2px solid var(--accent)}
+.reel-row{display:grid;grid-auto-flow:column;grid-auto-columns:clamp(180px,19vw,240px);gap:14px;overflow-x:auto;padding-bottom:12px;scroll-snap-type:x mandatory}
+.reel{position:relative;aspect-ratio:9/16;overflow:hidden;background:var(--green);scroll-snap-align:start;text-decoration:none;color:#fff}
+.reel img{width:100%;height:100%;object-fit:cover;transition:transform .6s var(--ease)}
+.reel.land img{object-fit:contain}
+.reel:hover img{transform:scale(1.04)}
+.reel .ic{position:absolute;top:10px;right:10px;width:36px;height:36px;border-radius:50%;background:rgba(18,23,22,.6);display:grid;place-items:center}
+.reel .ic svg{width:16px;height:16px}
+.reel .rc{position:absolute;inset:auto 0 0 0;padding:28px 12px 12px;background:linear-gradient(0deg,rgba(0,0,0,.75),transparent);font-family:var(--f-mono);font-size:10.5px;letter-spacing:.06em;text-transform:uppercase}
+.reel .rc b{display:block;font-family:var(--f-display);font-size:13px;letter-spacing:.02em}
+
+/* produtos */
+.prods{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.6fr);gap:clamp(20px,3vw,48px);align-items:start}
+.plist{display:flex;flex-direction:column;border-top:2px solid var(--ink);position:sticky;top:88px}
+.pbtn{all:unset;cursor:pointer;display:grid;grid-template-columns:28px minmax(0,1fr) auto;gap:12px;align-items:center;padding:16px 0 16px 0;border-bottom:1px solid var(--line);color:var(--muted);transition:padding .3s var(--ease),color .2s}
+.pbtn .n{font-family:var(--f-mono);font-size:12px}
+.pbtn b{font-weight:720;font-variation-settings:"wdth" 118;text-transform:uppercase;font-size:clamp(15px,1.35vw,19px);line-height:1.1}
+.pbtn small{display:block;font-family:var(--f-mono);font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;margin-top:4px;font-weight:400}
+.pbtn .dot{width:10px;height:10px;border-radius:50%;background:var(--c)}
+.pbtn[aria-selected="true"]{color:var(--ink);padding-left:12px;box-shadow:inset 3px 0 0 var(--accent)}
+.pbtn:focus-visible{outline:2px solid var(--accent)}
+@media(max-width:980px){.prods{grid-template-columns:1fr}.plist{position:static;flex-direction:row;overflow-x:auto;border-top:0;border-bottom:1px solid var(--line);scrollbar-width:none}.pbtn{flex:0 0 auto;grid-template-columns:auto;padding:12px 18px 12px 0;border-bottom:0}.pbtn .n,.pbtn .dot{display:none}.pbtn small{display:none}.pbtn[aria-selected="true"]{padding-left:0;box-shadow:inset 0 -3px 0 var(--accent)}}
+.pcard{background:var(--night);color:#EEF1EF;overflow:hidden}
+.pc-img{position:relative;aspect-ratio:16/7;overflow:hidden}
+.pc-img img{width:100%;height:100%;object-fit:cover}
+.pc-img::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(18,23,22,.95) 0%,rgba(18,23,22,.2) 55%,transparent 75%)}
+.pc-title{position:absolute;left:clamp(20px,3vw,40px);right:clamp(20px,3vw,40px);bottom:18px;z-index:2}
+.pc-title .tag{color:var(--c)}
+.pc-title h3{font-size:clamp(28px,3.4vw,48px);margin-top:8px}
+.pc-body{padding:clamp(20px,3vw,40px);display:flex;flex-direction:column;gap:28px}
+.pc-body>p{margin:0;color:#C3CAC7;max-width:66ch;font-size:16.5px}
+.pc-facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--nline);border-bottom:1px solid var(--nline)}
+.pc-facts>div{padding:16px 16px 16px 0;display:flex;flex-direction:column;gap:6px}
+.pc-facts>div+div{padding-left:16px;border-left:1px solid var(--nline)}
+.pc-facts b{font-weight:300;font-size:clamp(26px,2.6vw,38px);line-height:1;letter-spacing:-.02em}
+.pc-facts span{font-family:var(--f-mono);font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:#9AA4A0}
+.pc-cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px}
+.pc-cols h4{margin:0 0 10px;font-family:var(--f-mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--c);font-weight:500}
+.pc-cols ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
+.pc-cols li{font-size:15px;padding-left:16px;position:relative;color:#DCE1DE}
+.pc-cols li::before{content:"";position:absolute;left:0;top:.65em;width:7px;height:1px;background:var(--c)}
+.pc-cal{display:flex;flex-direction:column;gap:0}
+.pc-cal div{display:grid;grid-template-columns:96px minmax(0,1fr);gap:10px;padding:7px 0;border-bottom:1px solid var(--nline);font-size:14px}
+.pc-cal div span:first-child{font-family:var(--f-mono);font-size:11px;letter-spacing:.04em;color:#9AA4A0;padding-top:2px}
+@media(max-width:700px){.pc-cols{grid-template-columns:1fr}.pc-facts{grid-template-columns:1fr}.pc-facts>div+div{padding-left:0;border-left:0;border-top:1px solid var(--nline)}.pc-img{aspect-ratio:4/3}}
+.cotas{border-top:2px solid #EEF1EF}
+.cota{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 20px;padding:16px 0;border-bottom:1px solid var(--nline);align-items:baseline}
+.cota b{font-weight:720;font-variation-settings:"wdth" 118;text-transform:uppercase;font-size:16px}
+.cota .v{font-weight:300;font-size:clamp(22px,2.2vw,30px);color:var(--c);white-space:nowrap;font-variant-numeric:tabular-nums}
+.cota p{grid-column:1/-1;margin:0;font-size:14px;color:#AEB7B3}
+.pc-warn{font-family:var(--f-mono);font-size:11px;line-height:1.6;color:#AEB7B3;border:1px solid var(--nline);padding:12px 14px}
+.pc-warn b{color:var(--gold);font-weight:500}
+
+/* temporada */
+.legend{display:flex;flex-wrap:wrap;gap:8px 18px;margin-bottom:22px}
+.legend span{display:inline-flex;align-items:center;gap:8px;font-family:var(--f-mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.legend i{width:10px;height:10px;border-radius:50%;background:var(--c);box-shadow:0 0 0 1px rgba(0,0,0,.15)}
+.season{border-top:2px solid var(--ink)}
+.mrow{display:grid;grid-template-columns:160px minmax(0,1fr);gap:16px;padding:14px 0;border-bottom:1px solid var(--line)}
+.mrow>b{font-weight:760;font-variation-settings:"wdth" 120;text-transform:uppercase;font-size:18px;line-height:1.1;padding-top:6px;padding-right:12px;overflow-wrap:anywhere}
+.evs{display:flex;flex-wrap:wrap;gap:8px}
+.ev{all:unset;cursor:pointer;display:flex;flex-direction:column;gap:6px;padding:10px 12px;background:var(--card);border:1px solid var(--line);min-width:190px;max-width:290px;transition:border-color .2s,transform .2s}
+.ev:hover,.ev[aria-pressed="true"]{border-color:var(--ink)}
+.ev:focus-visible{outline:2px solid var(--accent)}
+.ev .d{font-family:var(--f-mono);font-size:11px;color:var(--muted)}
+.ev .t{font-weight:700;font-size:14.5px;line-height:1.2}
+.ev .dots{display:flex;gap:5px;flex-wrap:wrap}
+.ev .dots i{font-style:normal;font-family:var(--f-mono);font-size:9.5px;letter-spacing:.05em;text-transform:uppercase;padding:3px 6px;background:var(--c);color:#16191A}
+.ev.shared{border-color:var(--gold-dk);box-shadow:inset 0 3px 0 var(--gold)}
+.ev.tbc{background:transparent;border-style:dashed}
+@media(max-width:700px){.mrow{grid-template-columns:1fr;gap:8px}.ev{min-width:0;max-width:none;flex:1 1 100%}}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;border-top:1px solid var(--line);margin-top:40px}
+.facts>div{padding:20px 22px 0 0}
+.facts>div+div{padding-left:22px;border-left:1px solid var(--line)}
+.facts b{display:block;font-weight:720;font-variation-settings:"wdth" 118;text-transform:uppercase;font-size:16px;margin-bottom:8px}
+.facts p{margin:0;font-size:15px;color:var(--muted)}
+@media(max-width:820px){.facts{grid-template-columns:1fr}.facts>div,.facts>div+div{padding:18px 0;border-left:0;border-bottom:1px solid var(--line)}}
+
+/* respiro */
+.respiro{padding:0;height:clamp(440px,76vh,800px);position:relative;overflow:hidden;color:#F2F3F1}
+.respiro img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% 22%}
+.respiro::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(18,23,22,.85) 0%,rgba(18,23,22,.4) 45%,transparent 72%)}
+.respiro .wrap{position:relative;z-index:2;height:100%;display:flex;flex-direction:column;justify-content:flex-end;padding-bottom:clamp(32px,5vw,64px);gap:16px}
+.respiro .h2{max-width:16ch}
+.respiro p{max-width:44ch;color:#D9DEDB;margin:0}
+@media(max-width:700px){.respiro{height:auto;background:var(--night)}.respiro img{position:relative;height:auto;aspect-ratio:4/5;object-position:55% 30%}.respiro::after{inset:0 0 auto 0;aspect-ratio:4/5;height:auto;background:linear-gradient(180deg,transparent 70%,#121716 100%)}.respiro .wrap{padding-top:16px;padding-bottom:48px}}
+
+/* experiência */
+.exp{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.2fr);gap:clamp(24px,4vw,72px);align-items:start}
+.exp figure{margin:0;position:relative;aspect-ratio:4/5;overflow:hidden;position:sticky;top:96px}
+.exp figure img{width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+.tl{list-style:none;margin:0;padding:0;border-top:2px solid #EEF1EF}
+.tl li{display:grid;grid-template-columns:72px minmax(0,1fr);gap:16px;padding:18px 0;border-bottom:1px solid var(--nline)}
+.tl .w{font-family:var(--f-mono);font-size:12px;color:var(--gold);padding-top:3px}
+.tl b{display:block;font-weight:720;font-variation-settings:"wdth" 118;text-transform:uppercase;font-size:17px;margin-bottom:4px}
+.tl p{margin:0;font-size:15px;color:#B9C1BD}
+.tl .who{display:block;margin-top:6px;font-family:var(--f-mono);font-size:10.5px;letter-spacing:.06em;text-transform:uppercase;color:#7F8A86}
+.rules{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin-top:clamp(40px,5vw,64px);border-top:1px solid var(--nline)}
+.rules>div{padding:20px 22px 0 0}
+.rules>div+div{padding-left:22px;border-left:1px solid var(--nline)}
+.rules b{display:block;font-weight:720;font-variation-settings:"wdth" 118;text-transform:uppercase;font-size:16px;margin-bottom:8px;color:var(--gold)}
+.rules p{margin:0;font-size:15px;color:#B9C1BD}
+@media(max-width:900px){.exp{grid-template-columns:1fr}.exp figure{position:relative;top:0}.rules{grid-template-columns:1fr}.rules>div,.rules>div+div{padding:18px 0;border-left:0;border-bottom:1px solid var(--nline)}}
+
+/* investimento */
+.tablewrap{overflow-x:auto;border-top:2px solid var(--ink)}
+table{border-collapse:collapse;width:100%;min-width:760px}
+th,td{text-align:left;padding:14px 12px;border-bottom:1px solid var(--line);vertical-align:top;font-size:15px}
+th{font-family:var(--f-mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:500}
+td.pr{font-variant-numeric:tabular-nums;white-space:nowrap;font-weight:600}
+td .pn{display:flex;align-items:center;gap:10px;font-weight:720;font-variation-settings:"wdth" 118;text-transform:uppercase;font-size:15px}
+td .pn i{width:10px;height:10px;border-radius:50%;background:var(--c);box-shadow:0 0 0 1px rgba(0,0,0,.2);flex:none}
+td small{display:block;color:var(--muted);font-size:13px;font-weight:400;margin-top:2px}
+.layers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin-top:48px;border-top:2px solid var(--ink)}
+.layers>div{padding:20px 22px 0 0;display:flex;flex-direction:column;gap:8px}
+.layers>div+div{padding-left:22px;border-left:1px solid var(--line)}
+.layers b{font-weight:760;font-variation-settings:"wdth" 120;text-transform:uppercase;font-size:clamp(20px,2vw,26px)}
+.layers p{margin:0;color:var(--muted);font-size:15px}
+@media(max-width:820px){.layers{grid-template-columns:1fr}.layers>div,.layers>div+div{padding:18px 0;border-left:0;border-bottom:1px solid var(--line)}}
+details.deliv{margin-top:40px;border-top:1px solid var(--line)}
+details.deliv summary{cursor:pointer;list-style:none;padding:18px 0;display:flex;justify-content:space-between;align-items:center;font-weight:700;font-variation-settings:"wdth" 115;text-transform:uppercase;letter-spacing:.04em}
+details.deliv summary::-webkit-details-marker{display:none}
+details.deliv summary::after{content:"+";font-weight:300;font-size:26px;line-height:1;color:var(--accent)}
+details.deliv[open] summary::after{content:"−"}
+#deliv td,#deliv th{text-align:center}
+#deliv td:first-child,#deliv th:first-child{text-align:left}
+.dot{display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--accent)}
+.dash{display:inline-block;width:12px;height:1px;background:var(--line);vertical-align:middle}
+
+/* direitos */
+.rights{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border-top:2px solid var(--ink)}
+.rights>div{padding:22px 22px 0 0;display:flex;flex-direction:column;gap:8px}
+.rights>div+div{padding-left:22px;border-left:1px solid var(--line)}
+.rights b{font-weight:740;font-variation-settings:"wdth" 118;text-transform:uppercase;font-size:17px}
+.rights p{margin:0;font-size:14.5px;color:var(--muted)}
+.rights .who{font-family:var(--f-mono);font-size:10.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--gold-dk)}
+@media(max-width:900px){.rights{grid-template-columns:1fr 1fr}.rights>div:nth-child(3){border-left:0;padding-left:0}.rights>div:nth-child(n+3){border-top:1px solid var(--line);margin-top:20px}}
+@media(max-width:560px){.rights{grid-template-columns:1fr}.rights>div,.rights>div+div{padding:18px 0;border-left:0;border-bottom:1px solid var(--line);margin:0}}
+
+/* fechamento */
+.closing{padding:0;position:relative;overflow:hidden;min-height:min(94vh,900px);display:flex;align-items:flex-end;color:#F2F3F1;background:var(--night)}
+.closing>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 18%}
+.closing::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(18,23,22,.94) 0%,rgba(18,23,22,.7) 42%,rgba(18,23,22,.15) 78%)}
+.closing .wrap{position:relative;z-index:2;width:100%;padding-block:clamp(48px,7vw,96px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,4vw,72px);align-items:end}
+.closing .lead{color:#DCE1DE;margin-top:18px}
+.asks{list-style:none;margin:0;padding:0;counter-reset:n}
+.asks li{counter-increment:n;display:grid;grid-template-columns:40px minmax(0,1fr);gap:12px;padding:16px 0;border-bottom:1px solid rgba(242,243,241,.25)}
+.asks li::before{content:counter(n,decimal-leading-zero);font-family:var(--f-mono);font-size:12px;color:var(--gold);padding-top:3px}
+.asks b{display:block;font-weight:740;font-variation-settings:"wdth" 118;text-transform:uppercase;font-size:17px;margin-bottom:4px}
+.asks p{margin:0;font-size:15px;color:#C9D0CC}
+.btn{display:inline-flex;align-items:center;gap:14px;padding:16px 24px;background:#F2F3F1;color:#16191A;text-decoration:none;font-weight:650;font-variation-settings:"wdth" 115;text-transform:uppercase;letter-spacing:.08em;font-size:13px;margin-top:28px;transition:background .25s}
+.btn:hover{background:var(--gold)}
+.btn i{width:22px;height:1px;background:currentColor;transition:width .4s var(--ease)}
+.btn:hover i{width:38px}
+@media(max-width:900px){.closing .wrap{grid-template-columns:1fr}.closing>img{object-position:50% 10%}}
+footer{padding:28px 0;border-top:1px solid var(--line)}
+footer .terms{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 32px;margin-top:16px}
+footer .terms p{margin:0;padding:10px 0;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}
+@media(max-width:700px){footer .terms{grid-template-columns:1fr}}
+
+@media(min-width:701px){
+ .respiro{background:var(--night)}
+ .respiro img{left:auto;right:0;width:64%;object-position:52% 30%}
+ .respiro::after{background:linear-gradient(90deg,#121716 36%,rgba(18,23,22,.6) 42%,rgba(18,23,22,0) 52%)}
+ .respiro .h2{max-width:12ch;font-size:clamp(30px,3.8vw,56px)}
+ .respiro p{max-width:34ch}
+}
+
+.fronts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(12px,1.6vw,20px)}
+.front{position:relative;overflow:hidden;background:#123a2f;display:flex;flex-direction:column}
+.front .fi{position:relative;aspect-ratio:4/3;overflow:hidden}
+.front img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1s var(--ease)}
+.front:hover img{transform:scale(1.04)}
+.front .fi::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#123a2f 0%,rgba(18,58,47,0) 40%)}
+.front>div:last-child{padding:clamp(18px,2.2vw,30px);padding-top:4px}
+.front h3{text-transform:none;font-weight:500;font-variation-settings:"wdth" 100;font-size:clamp(24px,2.2vw,34px);line-height:1.1;letter-spacing:-.01em;margin-bottom:16px}
+.front ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
+.front li{font-size:15px;color:#DCE1DE;padding-left:18px;position:relative}
+.front li::before{content:"";position:absolute;left:0;top:.7em;width:9px;height:1px;background:var(--gold)}
+@media(max-width:900px){.fronts{grid-template-columns:1fr}}
+
+.big{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(20px,3vw,48px);border-top:2px solid #EEF1EF;padding-top:clamp(24px,3vw,40px)}
+.big-main b{display:block;font-weight:300;font-variation-settings:"wdth" 100;font-size:clamp(56px,8.4vw,124px);line-height:.95;letter-spacing:-.04em;color:var(--gold);margin:10px 0 8px;white-space:nowrap}
+.big-main p{margin:0;font-size:clamp(17px,1.5vw,20px);color:#DCE7E1;max-width:30ch}
+.big-main .mono{color:#A9C4B8}
+.big-side{display:flex;flex-direction:column}
+.big-side>div{display:grid;grid-template-columns:minmax(120px,auto) minmax(0,1fr);gap:18px;align-items:baseline;padding:16px 0;border-bottom:1px solid rgba(238,241,239,.18)}
+.big-side>div:first-child{padding-top:0}
+.big-side b,.ngrid b{font-weight:300;font-size:clamp(30px,3vw,44px);line-height:1;letter-spacing:-.02em;font-variant-numeric:tabular-nums;white-space:nowrap}
+.big-side span,.ngrid span{font-size:15px;color:#C9DDD4}
+.ngroup{margin-top:clamp(40px,5vw,64px)}
+.nh{font-family:var(--f-mono);font-size:12px;letter-spacing:.12em;font-weight:500;color:var(--gold);margin-bottom:14px}
+.ngrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid rgba(238,241,239,.3)}
+.ngrid>div{padding:20px 20px 20px 0;display:flex;flex-direction:column;gap:8px;border-bottom:1px solid rgba(238,241,239,.18)}
+.ngrid>div:not(:nth-child(3n+1)){padding-left:20px;border-left:1px solid rgba(238,241,239,.18)}
+@media(max-width:900px){.big{grid-template-columns:1fr}.ngrid{grid-template-columns:1fr 1fr}.ngrid>div:not(:nth-child(3n+1)){padding-left:0;border-left:0}.ngrid>div:nth-child(even){padding-left:16px;border-left:1px solid rgba(238,241,239,.18)}}
+@media(max-width:520px){.ngrid{grid-template-columns:1fr}.ngrid>div:nth-child(even){padding-left:0;border-left:0}.big-side>div{grid-template-columns:1fr;gap:6px}}
+
+/* números compacto */
+.numeros{padding:clamp(48px,6vw,88px) 0}
+.numeros .head{margin-bottom:clamp(24px,3vw,40px)}
+.numeros .ngroup{margin-top:clamp(28px,3.5vw,44px)}
+.nsrc{font-size:9.5px;line-height:1.55;margin-top:14px;color:#8FB0A2;opacity:.85;max-width:140ch}
+
+/* ===== movimento ===== */
+.prog{position:absolute;left:0;bottom:0;height:2px;width:100%;background:var(--gold);transform:scaleX(0);transform-origin:0 50%;will-change:transform}
+.top .wrap{transition:height .4s var(--ease)}
+.top.slim .wrap{height:54px}
+/* linha de abertura de cada seção */
+section[data-sec]:not(.cover)::before{content:"";position:absolute;left:0;top:0;height:1px;width:100%;background:currentColor;opacity:.16;transform:scaleX(0);transform-origin:0 50%;transition:transform 1.4s var(--ease)}
+section.in::before{transform:scaleX(1)!important}
+/* títulos palavra a palavra */
+.h2 .w{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.06em;margin-bottom:-.06em}
+.h2 .w>span{display:inline-block;transition:transform 1s var(--ease);transition-delay:calc(var(--d,0)*55ms)}
+.h2.pre-w .w>span{transform:translateY(105%)}
+/* imagens com cortina */
+.wipe{transition:clip-path 1.25s var(--ease)}
+.wipe img{transition:transform 1.8s var(--ease)}
+.wipe.pre-i{clip-path:inset(0 0 100% 0)}
+.wipe.pre-i img{transform:scale(1.12)}
+/* entrada em cascata */
+.stg>*{transition:opacity .8s var(--ease),transform .8s var(--ease);transition-delay:calc(var(--i,0)*80ms)}
+.stg.pre-s>*{opacity:0;transform:translateY(18px)}
+/* parallax leve */
+.respiro img,.closing>img{will-change:transform}
+@media (prefers-reduced-motion:reduce){.h2.pre-w .w>span,.wipe.pre-i,.wipe.pre-i img,.stg.pre-s>*{transform:none;clip-path:none;opacity:1}section[data-sec]::before{transform:scaleX(1)}}
+
+.cv-copy .h1{font-size:clamp(30px,7.3vw,104px);line-height:.92;letter-spacing:-.01em;white-space:nowrap}
+.cv-copy{row-gap:clamp(18px,2.4vw,32px)}
+.cv-copy .h1 small{font-size:clamp(18px,2.2vw,34px)}
+.reel video{width:100%;height:100%;object-fit:cover;display:block}
+.reel.land video{object-fit:contain;background:#0d1110}
+div.reel{cursor:default}
+/* cabeçalhos de seção: texto sempre abaixo do título, sem sobreposição */
+.head .h2,.closing .h1{overflow-wrap:normal}
+.head{grid-template-columns:minmax(0,1fr);align-items:start;row-gap:18px}
+.head .h2{max-width:22ch}
+.head>.body,.head>p{max-width:62ch;margin:0}
+@media(max-width:700px){.respiro .wrap{padding-bottom:64px}.closing{display:block;background:var(--night)}.closing>img{position:relative!important;inset:auto!important;height:auto!important;aspect-ratio:4/5;object-position:62% 30%!important;transform:none!important}.closing::after{display:none}}
+@media(max-width:900px){.closing .wrap{padding-top:40px}}
+.closing .asks{background:rgba(12,18,16,.74);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);padding:8px clamp(16px,2vw,28px)}
+.closing .asks li:last-child{border-bottom:0}
+#capa .cv-bg{height:min(calc(100vw / 1.778),calc(100svh - 64px))}#capa .cv-bg video{object-position:50% 50%}#capa .cv-bg::after{background:linear-gradient(180deg,rgba(18,23,22,.25) 0%,rgba(18,23,22,0) 18%,rgba(18,23,22,0) 86%,#121716 100%)}#capa .snd{bottom:auto;top:16px}#capa .cap{bottom:auto;top:16px}
+@media(max-width:700px){#capa .cv-bg{height:66.7vw}#capa .cap{display:none}}
+button.reel{all:unset;position:relative;aspect-ratio:9/16;overflow:hidden;background:var(--green);scroll-snap-align:start;color:#fff;cursor:pointer;display:block}
+button.reel:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+/* sem viúvas */
+h1,h2,h3,h4,.h1,.h2,.cv-q{text-wrap:balance}
+p,li,figcaption,small,span,b,summary{text-wrap:pretty}
+
+.lb{border:0;padding:0;margin:0;max-width:none;max-height:none;width:100vw;height:100dvh;background:rgba(8,12,11,.94);color:#EEF1EF}
+.lb[open]{display:grid;grid-template-columns:64px minmax(0,1fr) 64px;align-items:center}
+.lb::backdrop{background:rgba(8,12,11,.94)}
+.lb-f{margin:0;height:100dvh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;padding:56px 0 20px}
+.lb-f img,.lb-f video{max-width:100%;max-height:calc(100dvh - 140px);object-fit:contain;display:block;background:#000}
+.lb-f figcaption{display:flex;flex-wrap:wrap;justify-content:center;text-align:center;padding:0 8px;gap:6px 14px;align-items:baseline;font-family:var(--f-mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:#B9C1BD}
+.lb-f figcaption i{white-space:nowrap}
+.lb-f figcaption b{font-family:var(--f-display);font-size:14px;color:#fff;letter-spacing:.02em}
+.lb button{all:unset;cursor:pointer;color:#fff;font-size:44px;line-height:1;text-align:center;opacity:.8}
+.lb button:hover,.lb button:focus-visible{opacity:1}
+.lb .lb-x{position:absolute;top:12px;right:18px;font-size:40px;z-index:2}
+.lb .lb-p,.lb .lb-n{height:100%;display:grid;place-items:center}
+.lb-f{min-width:0;width:100%}
+@media(max-width:700px){.lb[open]{grid-template-columns:40px minmax(0,1fr) 40px}.lb button{font-size:34px}}
+
+/* ajustes de largura para não haver viúvas nem texto sobrando */
+.head{grid-template-columns:minmax(0,1fr);align-items:start;row-gap:18px}
+.head .h2{max-width:22ch}
+.head>.body,.head>p{max-width:62ch;margin:0}
+.pc-title h3{font-size:clamp(26px,3vw,42px)}
+.steps b{font-size:clamp(19px,1.75vw,25px)}
+@media(max-width:700px){.cota{grid-template-columns:1fr}.cota b{font-size:14px}.pc-title h3{font-size:clamp(18px,5.1vw,24px);letter-spacing:-.01em}}
+.respiro .h2{max-width:13ch;font-size:clamp(30px,3.4vw,48px)}
+
+.mrow>b{overflow-wrap:normal}
+.mrow>b.mlong{font-size:14px;letter-spacing:.01em;white-space:nowrap;padding-top:8px}
+@media(max-width:1180px){.topnav{display:none}.hub{margin-left:auto}}
+@media(max-width:600px){.hub .hl{display:none}.hub{padding:7px 10px;margin-left:12px}.brand{gap:10px}.brand span{padding-left:10px}}
+</style>
+</head>
+<body>
+<header class="top" id="top"><div class="prog" aria-hidden="true"></div>
+  <div class="wrap">
+    <a class="brand" href="#capa" aria-label="CBH Casa CBH 2027"><img src="assets/cbh-logo-branco.png" alt="CBH" width="120" height="34"><span>CASA CBH<br>2027</span></a>
+    <nav class="topnav" aria-label="Seções">
+      <a href="#jornada">Jornada</a><a href="#numeros">Mercado</a><a href="#produtos">Produtos</a><a href="#temporada">Temporada</a><a href="#experiencia">Experiência</a><a href="#frentes">Entregas</a><a href="#investimento">Investimento</a>
+    </nav>
+    <a class="hub" href="../index.html"><span class="hl">Todas as </span>modalidades</a>
+  </div>
+</header>
+
+<!-- 01 CAPA -->
+<section class="cover" id="capa" data-sec>
+  <div class="cv-bg"><video id="heroVid" src="assets/hero-cc.mp4" poster="assets/hero-cc-poster.jpg" autoplay muted loop playsinline preload="auto" aria-label="Filme da Seletiva da Juventude na Casa CBH: picadeiro coberto, pista externa, atletas e premiação"></video><span class="cap">Seletiva da Juventude · Casa CBH, Indaiatuba (SP) · registro real</span><button class="snd" type="button" aria-pressed="false">Ativar som</button></div>
+  <div class="wrap cv-copy">
+    <div style="grid-column:1/-1">
+      <span class="tag">Proposta CBH · Temporada 2027</span>
+      <h1 class="h1" style="margin-top:14px"><small>Projeto comercial</small>Casa CBH</h1>
+    </div>
+    <p class="cv-q">Onde o hipismo brasileiro treina, compete e celebra os seus campeões?</p>
+    <p class="lead" style="margin:0">Seis produtos para a marca estar na sede própria da Confederação, em Indaiatuba: do naming rights da Casa ao picadeiro coberto, ao Prêmio Hipismo Brasil, à temporada de eventos, à hospitalidade e aos grandes eventos que o complexo recebe.</p>
+  </div>
+</section>
+<div class="stats">
+  <div class="wrap">
+    <div><b>68 mil m²</b><span>de área projetada para o alto rendimento</span></div>
+    <div><b>62</b><span>baias de alvenaria em três pavilhões</span></div>
+    <div><b>11</b><span>suítes no Santuário do Atleta</span></div>
+    <div><b>6 km</b><span>do Aeroporto Internacional de Viracopos</span></div>
+  </div>
+</div>
+
+<!-- 02 JORNADA -->
+<section class="dark" id="jornada" data-sec>
+  <div class="wrap">
+    <div class="story">
+      <div class="rv">
+        <span class="tag">A casa do hipismo brasileiro</span>
+        <h2 class="h2" style="margin-top:16px">Pela primeira vez, uma sede que é da CBH.</h2>
+        <p class="lead">A Casa CBH foi inaugurada em 2 de maio de 2026, em Indaiatuba (SP), com apoio do Comitê Olímpico do Brasil e do Comitê Paralímpico Brasileiro.</p>
+        <p class="body">É o primeiro polo próprio da Confederação: pistas cobertas e de grama, três pavilhões, área residencial para atletas e uma sala panorâmica com vista para os picadeiros. Ali o hipismo treina, compete e se encontra, das seletivas da Juventude aos internacionais de Volteio e Paradestramento. A marca parceira passa a fazer parte do endereço do esporte.</p>
+      </div>
+      <figure class="rv"><img src="assets/jornada.jpg" alt="Amazona em um cavalo castanho trota no picadeiro coberto da Casa CBH, com obstáculos ao fundo" loading="lazy" decoding="async" style="object-position:40% 50%"><span class="cap">Picadeiro coberto · Casa CBH · registro real</span></figure>
+    </div>
+    <div class="steps">
+      <div class="rv"><span class="k">01 · Treinar</span><b>Estrutura de alto rendimento</b><p>Pista indoor de 70 m x 30 m, pistas de grama, 62 baias e suítes para atletas e equipes em preparação.</p><div class="pp"><span class="chip" style="--c:var(--p2)"><i></i>Picadeiro coberto</span><span class="chip" style="--c:var(--p5)"><i></i>Hospitalidade</span></div></div>
+      <div class="rv"><span class="k">02 · Competir</span><b>Calendário de várias modalidades</b><p>Seletivas da Juventude, Circuito Indoor, internacionais e Brasileiros, além de eventos de outras entidades.</p><div class="pp"><span class="chip" style="--c:var(--p4)"><i></i>Temporada</span><span class="chip" style="--c:var(--p6)"><i></i>Grandes eventos</span></div></div>
+      <div class="rv"><span class="k">03 · Celebrar</span><b>A noite dos campeões</b><p>O Prêmio Hipismo Brasil reúne os melhores do ano e dirigentes do esporte olímpico e paralímpico.</p><div class="pp"><span class="chip" style="--c:var(--p3)"><i></i>Prêmio</span><span class="chip" style="--c:var(--p1)"><i></i>Naming rights</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- NÚMEROS DO MERCADO -->
+<section id="numeros" class="numeros" data-sec style="background:var(--green);color:#EEF1EF">
+  <div class="wrap">
+    <div class="head">
+      <div class="stack rv"><span class="tag" style="color:var(--gold)">O tamanho do mercado</span><h2 class="h2">O cavalo move o Brasil.</h2></div>
+      <p class="body rv" style="color:#C9DDD4">O estudo mais recente do Complexo do Agronegócio do Cavalo, da CNA com a ESALQ/USP, mostra uma cadeia maior do que muitos setores tradicionais. O esporte está no centro dela.</p>
+    </div>
+    <div class="big rv">
+      <div class="big-main"><span class="mono">Renda gerada por ano</span><b>R$ 61,2 bi</b><p>pelo Complexo do Agronegócio do Cavalo no Brasil</p></div>
+      <div class="big-side">
+        <div><b>1,88 mi</b><span>ocupações, 702 mil diretas</span></div>
+        <div><b>9,3 mi</b><span>equídeos no país, 3º maior rebanho de equinos do mundo</span></div>
+        <div><b>67,1%</b><span>dos equídeos usados em esporte e lazer</span></div>
+      </div>
+    </div>
+    <div class="ngroup rv">
+      <h3 class="nh">Eventos e esporte</h3>
+      <div class="ngrid">
+        <div><b>10 mil</b><span>eventos equestres por ano no Brasil</span></div>
+        <div><b>R$ 2,18 bi</b><span>movimentados por ano em eventos</span></div>
+        <div><b>R$ 218 mil</b><span>de movimentação direta média por evento</span></div>
+        <div><b>36,9 mil</b><span>empregos gerados pelos eventos</span></div>
+        <div><b>R$ 14,3 mil</b><span>gasto médio anual por cavalo de esporte e lazer</span></div>
+        <div><b>R$ 90,9 mi</b><span>por ano em competições internacionais; 200 cavalos brasileiros competem no exterior</span></div>
+      </div>
+    </div>
+    <div class="ngroup rv">
+      <h3 class="nh">Hipismo</h3>
+      <div class="ngrid">
+        <div><b>R$ 1,1 bi</b><span>movimentados por ano pelo hipismo só no estado de São Paulo</span></div>
+        <div><b>42,2 mil</b><span>empregos diretos e indiretos do hipismo paulista</span></div>
+        <div><b>R$ 7,8 bi</b><span>de patrimônio estimado no hipismo paulista</span></div>
+        <div><b>25,8 mil</b><span>cavalos Brasileiro de Hipismo com registro ativo</span></div>
+        <div><b>+5 mil</b><span>atletas e mais de 60 eventos nacionais por ano na CBH</span></div>
+        <div><b>R$ 20 mi</b><span>em negócios esperados na Exposição Nacional do Cavalo Árabe 2026, na Casa CBH</span></div>
+      </div>
+    </div>
+    <p class="note nsrc">Fontes: CNA e ESALQ/USP, Estudo do Complexo do Agronegócio do Cavalo, novembro de 2026 (renda, ocupações, rebanho, eventos, custos, competições internacionais e registros da ABCCH em 2025). FPH e ESALQ/USP, Pesquisa sobre o Impacto Econômico do Hipismo no Estado de São Paulo, abril de 2026. CBH, dados institucionais, Diagnóstico CBH 2025 e ABCCA (Exposição Nacional do Cavalo Árabe 2026).</p>
+  </div>
+</section>
+
+<!-- 03 DIGITAL -->
+<section id="digital" data-sec>
+  <div class="wrap">
+    <div class="digi">
+      <div class="rv">
+        <span class="tag">Força digital CBH</span>
+        <h2 class="h2" style="margin-top:16px">A comunidade que acompanha cada prova.</h2>
+        <p class="body" style="margin-top:16px">O Instagram oficial da CBH cobre a inauguração, o Prêmio Hipismo Brasil e cada evento realizado na Casa CBH. É ali que a marca aparece junto com o resultado.</p>
+        <div class="nums">
+          <div><b>60.968</b><span class="mono">Seguidores</span></div>
+          <div><b>2,3 mi</b><span class="mono">Visualizações</span></div>
+          <div><b>209,8 mil</b><span class="mono">Contas alcançadas</span></div>
+          <div><b>74 mil</b><span class="mono">Interações</span></div>
+        </div>
+        <p class="note">Fonte: Relatório Redes Sociais CBH, outubro de 2026. Resultados orgânicos históricos, sem promessa de desempenho futuro.</p>
+      </div>
+      <a class="phone rv" href="https://www.instagram.com/cbhoficial/" target="_blank" rel="noopener" aria-label="Abrir o Instagram @cbhoficial"><img src="assets/instagram-cbh.jpg" alt="Perfil @cbhoficial no Instagram" loading="lazy" decoding="async"></a>
+    </div>
+    <div class="reels rv">
+      <span class="mono" style="color:var(--muted)">Cobertura no @cbhoficial · eventos de 2025 e 2026</span>
+      <div class="ev-tabs" role="tablist" id="evTabs" aria-label="Eventos"></div>
+      <div class="reel-row" id="reelRow"></div>
+      <p class="note">Cada card abre a publicação original no Instagram da CBH.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 04 PRODUTOS -->
+<section class="" id="produtos" data-sec style="background:var(--surface)">
+  <div class="wrap">
+    <div class="head">
+      <div class="stack rv">
+        <span class="tag">Seis produtos</span>
+        <h2 class="h2">Uma casa, seis portas de entrada.</h2>
+      </div>
+      <p class="body rv">Cada produto tem calendário, público e entregas próprios e pode ser contratado sozinho. Em todos, a marca escolhe a profundidade: naming, patrocínio oficial ou um evento.</p>
+    </div>
+    <div class="prods">
+      <div class="plist rv" role="tablist" id="plist" aria-label="Produtos"></div>
+      <div id="pcard" class="rv" role="tabpanel" aria-live="polite"></div>
+    </div>
+  </div>
+</section>
+
+<!-- 05 TEMPORADA -->
+<section id="temporada" data-sec>
+  <div class="wrap">
+    <div class="head">
+      <div class="stack rv">
+        <span class="tag">Mapa da temporada</span>
+        <h2 class="h2">Uma casa com agenda o ano inteiro.</h2>
+      </div>
+      <p class="body rv">Previsão 2027 por produto, montada sobre o que a Casa recebeu em 2026. Toque em um produto da legenda para destacar só os eventos dele.</p>
+    </div>
+    <div class="legend rv" id="legend"></div>
+    <div class="season rv" id="season"></div>
+    <div class="facts rv">
+      <div><b>Cinco modalidades em um endereço</b><p>Em 2026, a Casa recebeu eventos de Salto, Adestramento, Volteio, Paraequestre e Enduro, além dos campeões de sete modalidades no Prêmio Hipismo Brasil.</p></div>
+      <div><b>Primeiro Brasileiro de Salto na sede</b><p>Em setembro de 2026, o Campeonato Brasileiro de Jovens Cavaleiros foi o primeiro Brasileiro de Salto nas instalações da CBH.</p></div>
+      <div><b>A raça Árabe também está em casa</b><p>A 45ª Exposição Nacional do Cavalo Árabe, a maior da raça na América Latina, aconteceu na Casa CBH em julho de 2026.</p></div>
+    </div>
+    <p class="note">Fonte: publicações da CBH sobre os eventos de 2026 na Casa CBH e divulgação da ABCCA sobre a 45ª Exposição Nacional do Cavalo Árabe. As datas de 2027 são uma previsão com base em 2026 e estão sujeitas a alteração.</p>
+  </div>
+</section>
+
+<!-- RESPIRO -->
+<section class="respiro" aria-label="Vista aérea da Casa CBH">
+  <img src="assets/respiro.jpg" alt="Vista aérea da Casa CBH: pavilhões de telhado vermelho, pista de areia branca e áreas verdes em Indaiatuba" loading="lazy" decoding="async" style="object-position:30% 50%">
+  <div class="wrap">
+    <h2 class="h2">68 mil m² de hipismo.</h2>
+    <p>Entre o Aeroporto de Viracopos e o centro de Indaiatuba, a 85 km de São Paulo e 18 km de Campinas.</p>
+  </div>
+  <span class="cap">Casa CBH · Indaiatuba (SP) · registro real</span>
+</section>
+
+<!-- 06 EXPERIÊNCIA -->
+<section class="dark" id="experiencia" data-sec>
+  <div class="wrap">
+    <div class="head">
+      <div class="stack rv">
+        <span class="tag">Experiência do convidado</span>
+        <h2 class="h2">O convidado é recebido na casa do hipismo.</h2>
+      </div>
+      <p class="body rv">Em qualquer produto, a experiência segue o mesmo roteiro: do convite feito pela marca ao contato depois do evento.</p>
+    </div>
+    <div class="exp">
+      <figure class="rv"><img src="assets/experiencia.jpg" alt="Convidados conversam na varanda da Casa CBH durante o coquetel do Prêmio Hipismo Brasil, com as pistas ao fundo" loading="lazy" decoding="async" style="object-position:50% 40%"><span class="cap">Prêmio Hipismo Brasil · Casa CBH · registro real</span></figure>
+      <ol class="tl rv">
+        <li><span class="w">D-30</span><div><b>A lista</b><p>A marca escolhe os convidados entre clientes e prospects da praça. A CBH envia o perfil do público e o programa da etapa.</p><span class="who">Marca · CBH</span></div></li>
+        <li><span class="w">D-21</span><div><b>O convite</b><p>Convite assinado pela marca para a visita, a prova e a sala panorâmica, com confirmação digital e consentimento de dados (LGPD).</p><span class="who">Marca · CBH aprova a peça</span></div></li>
+        <li><span class="w">D0</span><div><b>Chegada e sala panorâmica</b><p>Credenciamento nominal e recepção na sala de 60 m com vista para os picadeiros, com dez minutos sobre o que está em jogo no dia.</p><span class="who">CBH</span></div></li>
+        <li><span class="w">D0</span><div><b>Visita aos bastidores</b><p>Com um treinador da CBH, o convidado conhece os pavilhões, as baias e o Santuário do Atleta, onde ficam hospedados os conjuntos em preparação.</p><span class="who">CBH · gerência da Casa</span></div></li>
+        <li><span class="w">D0</span><div><b>Prova e pódio</b><p>As provas do dia assistidas da sala ou da arquibancada do picadeiro coberto. A marca entrega a premiação ou aparece no pódio, conforme a cota.</p><span class="who">CBH · comitê organizador</span></div></li>
+        <li><span class="w">D+14</span><div><b>Depois do evento</b><p>Fotos do convidado, filme da etapa e o próximo contato comercial, feito pela própria marca.</p><span class="who">Marca</span></div></li>
+      </ol>
+    </div>
+    <div class="rules">
+      <div class="rv"><b>Pessoa conta uma vez</b><p>Credencial nominal: quem participa de dois produtos no mesmo concurso aparece uma vez no público da praça.</p></div>
+      <div class="rv"><b>Espaço conta uma vez</b><p>A mesma sala serve ao naming, à temporada e ao Prêmio. Um espaço, um custo.</p></div>
+      <div class="rv"><b>Mídia conta uma vez</b><p>Placas e peças vistas no mesmo evento entram no relatório de um único produto.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- FRENTES DE ENTREGA -->
+<section id="frentes" style="background:#0E2A22;color:#EEF1EF">
+  <div class="wrap">
+    <div class="head">
+      <div class="stack rv"><span class="tag" style="color:var(--gold)">Frentes de entrega</span><h2 class="h2">Três formas de a marca entrar na Casa CBH.</h2></div>
+      <p class="body rv" style="color:#B9C1BD">Valem para qualquer um dos seis produtos. A cota escolhida define quantos eventos e qual profundidade em cada frente.</p>
+    </div>
+    <div class="fronts">
+      <article class="front rv"><div class="fi"><img src="assets/f-marca.jpg" alt="Painel CSN3* Casa CBH 2026 com placas de patrocinadores na pista externa" loading="lazy" decoding="async" style="object-position:62% 40%"></div><div><h3>Marca no endereço e nas pistas</h3><ul><li>Nome na fachada, no pórtico e na sinalização</li><li>Placas fixas nas pistas e na arquibancada</li><li>Premiação entregue pela marca</li><li>Fotos e reels oficiais com a marca</li></ul></div></article>
+      <article class="front rv"><div class="fi"><img src="assets/f-hospitalidade.jpg" alt="Premiados do Prêmio Hipismo Brasil posam com os troféus na sala da Casa CBH" loading="lazy" decoding="async" style="object-position:50% 30%"></div><div><h3>Hospitalidade que gera negócio</h3><ul><li>Sala panorâmica com convidados da marca</li><li>Agenda de eventos corporativos</li><li>Encontro com atletas hospedados</li><li>Contatos captados com consentimento</li></ul></div></article>
+      <article class="front rv"><div class="fi"><img src="assets/f-conteudo.jpg" alt="Painel verde com o logo da Casa CBH, arranjo de plantas e troféu de cavalo dourado" loading="lazy" decoding="async" style="object-position:50% 45%"></div><div><h3>Conteúdo e pertencimento</h3><ul><li>Série sobre a casa e quem vive nela</li><li>Bastidores de treinos e eventos</li><li>Posts e reels no feed da CBH</li><li>Relatório anual de exposição</li></ul></div></article>
+    </div>
+  </div>
+</section>
+
+<!-- 07 INVESTIMENTO -->
+<section id="investimento" data-sec>
+  <div class="wrap">
+    <div class="head">
+      <div class="stack rv">
+        <span class="tag">Investimento</span>
+        <h2 class="h2">Escolha o produto e a profundidade.</h2>
+        <p class="body">Valores anuais para 2027, sem custos de produção da marca. O naming rights da Casa pede contrato mínimo de três anos. Dois ou mais produtos contratados juntos têm condição especial.</p>
+      </div>
+    </div>
+    <div class="tablewrap rv"><table id="price"></table></div>
+    <div class="layers">
+      <div class="rv"><b>Naming</b><p>A marca dá nome ao produto: a Casa, a arena, o Prêmio, a temporada ou um espaço. Exclusividade de segmento e presença em todo o material oficial.</p></div>
+      <div class="rv"><b>Exposição de produto</b><p>Placas, sinalização, premiação e produto na sala, nas suítes e nas áreas de público. Entra em qualquer cota, conforme o inventário de cada espaço e evento.</p></div>
+      <div class="rv"><b>Custo de produção</b><p>Estande, brindes, uniformes de treino e peças físicas são produzidos pela marca ou orçados à parte. Não estão nos valores acima.</p></div>
+    </div>
+    <details class="deliv rv">
+      <summary>Ver entregáveis por produto</summary>
+      <div class="tablewrap"><table id="deliv"></table></div>
+      <p class="note"><span class="dot"></span> Incluso · <span class="dash"></span> Não se aplica. Entregas dependem do inventário de cada espaço, do organizador de cada evento e de aprovação da CBH.</p>
+    </details>
+  </div>
+</section>
+
+<!-- FECHAMENTO -->
+<section class="closing" id="fechamento" data-sec>
+  <img src="assets/fechamento.jpg" alt="Fachada da Casa CBH com o pavilhão verde envidraçado, palmeiras e caminho de pedra" loading="lazy" decoding="async" style="object-position:50% 50%">
+  <span class="cap" style="top:16px;bottom:auto">Casa CBH · Indaiatuba (SP) · registro real</span>
+  <div class="wrap">
+    <div>
+      <span class="tag" style="color:var(--gold)">Próximo passo</span>
+      <h2 class="h1" style="font-size:clamp(34px,4vw,60px);margin-top:14px">Três decisões para começar 2027.</h2>
+      <p class="lead">Com elas, a CBH reserva as praças e apresenta o plano de ativação em até dez dias.</p>
+      <a class="btn" href="https://wa.me/5511981818590?text=Ol%C3%A1%20Caroline!%20Vi%20o%20projeto%20comercial%20Casa%20CBH%202027%20da%20CBH%20e%20gostaria%20de%20conversar." target="_blank" rel="noopener">Entre em contato <i></i></a>
+    </div>
+    <ol class="asks">
+      <li><div><b>Categoria</b><p>Em qual segmento a marca quer exclusividade dentro da Casa CBH (por exemplo banco, automóveis, construção, saúde animal, bebidas premium).</p></div></li>
+      <li><div><b>Produtos e praças</b><p>Quais dos seis produtos e, nas cotas de evento, quais datas do calendário da Casa.</p></div></li>
+      <li><div><b>Profundidade</b><p>Naming, patrocínio oficial ou evento, em cada produto escolhido.</p></div></li>
+    </ol>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p class="mono">Confederação Brasileira de Hipismo · Casa CBH 2027</p>
+    <div class="terms">
+      <p>Valores de referência para a temporada 2027, sujeitos a disponibilidade de cota e de categoria no momento da contratação.</p>
+      <p>Datas, locais e etapas sujeitos ao calendário oficial da CBH e a alteração pelos comitês organizadores.</p>
+      <p>Toda peça, uso da marca CBH e ação com atletas dependem de aprovação prévia da CBH.</p>
+      <p>Convocação, imagens de prova, uniformes e marca Time Brasil são direitos específicos a validar.</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+/* ===== sem viúvas: une as duas últimas palavras de cada bloco de texto ===== */
+const NW_SEL='p,li,h1,h2,h3,h4,figcaption,summary,small,b,.cv-q,.lead,.body,.note,.ngrid span,.big-side span,.stats span,.pc-facts span,.pc-cal span,.nums span,.rc,.chip,.ev .t,.ev .d,.who,.cap,.tag,.k,td';
+function noWidow(root){
+ const els=root.matches&&root.matches(NW_SEL)?[root,...root.querySelectorAll(NW_SEL)]:[...(root.querySelectorAll?root.querySelectorAll(NW_SEL):[])];
+ els.forEach(el=>{
+  const w=document.createTreeWalker(el,NodeFilter.SHOW_TEXT,{acceptNode:n=>n.parentElement&&n.parentElement.closest(NW_SEL)===el||n.parentElement===el?NodeFilter.FILTER_ACCEPT:NodeFilter.FILTER_SKIP});
+  const ns=[];let n;while(n=w.nextNode()){if(n.textContent.trim())ns.push(n)}
+  if(!ns.length)return;
+  const last=ns[ns.length-1],t=last.textContent;
+  const m=t.match(/^([\s\S]*\S)( +)(\S+\s*)$/);
+  if(m){last.textContent=m[1]+" "+m[3];if(el.clientWidth&&el.scrollWidth>el.clientWidth+1)last.textContent=t;return}
+  if(ns.length>1&&/^\S+\s*$/.test(t)){const pv=ns[ns.length-2];if(/ +$/.test(pv.textContent)&&pv.parentElement===last.parentElement)pv.textContent=pv.textContent.replace(/ +$/," ")}
+ });
+}
+</script>
+<script>
+/* =====================================================================
+   DADOS EDITÁVEIS · CASA CBH 2027
+   ===================================================================== */
+const PRODUTOS=[
+ {id:"na",nome:"Naming rights da Casa CBH",sub:"O nome da casa do hipismo",c:"var(--p1)",img:"assets/p-naming.jpg",pos:"50% 50%",
+  texto:"A Casa CBH é a sede própria da Confederação em Indaiatuba (SP): 68 mil m² com três pavilhões, 62 baias de alvenaria, pistas cobertas e de grama e uma área residencial para atletas. O naming rights coloca a marca no nome do lugar onde o hipismo brasileiro treina, compete e celebra, o ano inteiro, em todas as modalidades.",
+  fatos:[["68 mil m²","de área total"],["5","modalidades competiram na Casa em 2026"],["6 km","do Aeroporto de Viracopos"]],
+  publico:["Atletas, treinadores e tratadores de todas as modalidades","Proprietários, criadores e famílias","Dirigentes do COB, do CPB e das federações","Imprensa e público das competições"],
+  entregas:["Nome da marca na Casa CBH (\"Casa CBH [Marca]\")","Marca na fachada, no pórtico e na sinalização","Citação em todo evento e transmissão da Casa","Espaço permanente de ativação","Reels e posts no feed da CBH","Relatório anual de exposição"],
+  cal:[["02/05/2026","Inauguração da Casa CBH com o Prêmio Hipismo Brasil"],["2026","Eventos de Salto, Adestramento, Volteio, Paraequestre e Enduro"],["2027","Primeira temporada completa com o nome da marca"]],
+  cotas:[["Naming rights","R$ 1,5 mi","Por ano, em contrato mínimo de três anos, com exclusividade de segmento."],["Parceiro fundador","R$ 500 mil","Marca em placa permanente de parceiro e em todos os eventos do ano."],["Fornecedor oficial","R$ 150 mil","Fornecimento técnico ou de produto para a operação da Casa, com citação."]],
+  aviso:"<b>A validar:</b> termos do naming rights dependem de aprovação da diretoria da CBH e dos acordos já firmados com o COB, o CPB e a Prefeitura de Indaiatuba."},
+ {id:"ar",nome:"Picadeiro coberto",sub:"A arena indoor com arquibancada",c:"var(--p2)",img:"assets/p-arena.jpg",pos:"50% 50%",
+  texto:"A pista coberta de 70 m x 30 m, com arquibancada, recebe treinos, clínicas e competições com qualquer clima. Em 2026, sediou a 1ª etapa do Desafio Indoor, provas da Seletiva da Juventude, internacionais de Volteio e o palco do Prêmio Hipismo Brasil. O produto dá nome à arena e coloca a marca em cada prova disputada ali.",
+  fatos:[["70 x 30 m","de pista coberta"],["3","internacionais de Volteio em 2026"],["Ano todo","sem depender do clima"]],
+  publico:["Atletas e equipes das provas indoor","Treinadores em clínicas e cursos","Público da arquibancada","Seguidores das transmissões e redes"],
+  entregas:["Naming do picadeiro coberto","Placas fixas na pista e na arquibancada","Marca nos obstáculos e no pódio","Hospitalidade nos eventos indoor","Reels e posts no feed da CBH","Relatório de exposição"],
+  cal:[["26 a 28/03/2026","CVI 1*, 2* e 3* de Volteio"],["22/05/2026","1ª etapa do Desafio Indoor"],["2027","Circuito Indoor, clínicas e internacionais previstos"]],
+  cotas:[["Naming da arena","R$ 400 mil","Nome no picadeiro coberto em 2027, com placas fixas."],["Patrocinador oficial","R$ 120 mil","Placas e obstáculo da marca em todos os eventos indoor."],["Evento","R$ 30 mil","Um evento indoor à escolha, com placas e pódio."]]},
+ {id:"pr",nome:"Prêmio Hipismo Brasil",sub:"A noite dos melhores do ano",c:"var(--p3)",img:"assets/p-premio.jpg",pos:"50% 40%",
+  texto:"O Prêmio Hipismo Brasil é o evento próprio da CBH que celebra os campeões do ranking nacional. A edição 2025 aconteceu em 2 de maio de 2026 e inaugurou a Casa CBH, com premiados de sete modalidades e a presença das diretorias do COB e do CPB. É a noite em que o hipismo inteiro está no mesmo salão.",
+  fatos:[["7","modalidades premiadas"],["1ª","edição na Casa CBH"],["COB e CPB","presentes na edição 2025"]],
+  publico:["Campeões e atletas de todas as modalidades","Proprietários, criadores e patrocinadores","Dirigentes do COB, do CPB e das federações","Imprensa esportiva e de estilo de vida"],
+  entregas:["Naming do Prêmio","Marca no palco, no telão e no backdrop","Troféu ou categoria entregue pela marca","Mesa e convites para clientes","Cobertura com reels e fotos oficiais","Relatório da noite"],
+  cal:[["02/05/2026","Prêmio Hipismo Brasil 2025 · inauguração da Casa CBH"],["2027","Prêmio Hipismo Brasil 2026 na Casa CBH"],["Ano todo","Ranking que leva ao Prêmio, nas sete modalidades"]],
+  cotas:[["Naming do Prêmio","R$ 350 mil","Nome no Prêmio Hipismo Brasil, com exclusividade de segmento."],["Patrocinador oficial","R$ 120 mil","Marca no palco e no telão, mesa e convites."],["Categoria","R$ 40 mil","Uma categoria ou troféu entregue pela marca."]]},
+ {id:"te",nome:"Temporada Casa CBH",sub:"Seletivas, circuitos e internacionais",c:"var(--p4)",img:"assets/p-temporada.jpg",pos:"50% 45%",
+  texto:"Em 2026, a Casa CBH recebeu o CSN3* com a Seletiva da Juventude e a 1ª etapa do Circuito Indoor, o primeiro Campeonato Brasileiro de Jovens Cavaleiros de Salto na sede, internacionais de Volteio e Paradestramento e o Brasileiro de Adestramento. A temporada reúne esses eventos em um só produto, com a marca nas pistas o ano todo.",
+  fatos:[["138","conjuntos só no Brasileiro Jovem Cavaleiro B"],["5","modalidades competindo na Casa"],["Mar a Nov","temporada de eventos"]],
+  publico:["Jovens atletas e suas famílias","Equipes de Salto, Volteio, Adestramento e Paraequestre","Treinadores e proprietários","Público e imprensa dos eventos"],
+  entregas:["Naming da temporada","Placas nas pistas de todos os eventos","Pódio e premiação com a marca","Espaço da marca na área de público","Reels e posts no feed da CBH","Relatório por evento"],
+  cal:[["19 a 24/05/2026","CSN3* · Seletiva da Juventude e Circuito Indoor"],["Set/2026","Campeonato Brasileiro de Jovens Cavaleiros"],["2027","Seletivas, circuitos e internacionais previstos"]],
+  cotas:[["Naming da temporada","R$ 300 mil","Nome na temporada de eventos CBH da Casa em 2027."],["Patrocinador oficial","R$ 100 mil","Placas e pódio em todos os eventos da temporada."],["Evento","R$ 25 mil","Um evento à escolha, com placas e premiação."]]},
+ {id:"ho",nome:"Hospitalidade e Santuário do Atleta",sub:"Sala panorâmica e suítes",c:"var(--p5)",img:"assets/p-hospitalidade.jpg",pos:"50% 50%",
+  texto:"A sala de estar de 7,5 m x 60 m, com bares e vista panorâmica para os picadeiros, é o espaço de relacionamento da Casa. Ao lado, o Santuário do Atleta tem 11 suítes onde ficam hospedados os principais nomes do hipismo nacional. O produto dá nome a esses espaços e abre a agenda deles para os clientes da marca.",
+  fatos:[["60 m","de sala com vista para as pistas"],["11","suítes no Santuário do Atleta"],["Ano todo","agenda de eventos e diárias"]],
+  publico:["Clientes e convidados da marca","Atletas de alto rendimento hospedados","Dirigentes e oficiais","Público das classes A e B"],
+  entregas:["Naming da sala panorâmica ou do Santuário","Produtos da marca nas suítes e no bar","Agenda de eventos corporativos","Encontros com atletas hospedados","Conteúdo de bastidores","Relatório de uso e convidados"],
+  cal:[["02/05/2026","Coquetel do Prêmio Hipismo Brasil na sala"],["Out/2026","45 cavalos do Sul-Americano da Juventude em quarentena na Casa"],["2027","Agenda de eventos corporativos e hospedagem"]],
+  cotas:[["Naming do espaço","R$ 250 mil","Nome na sala panorâmica ou no Santuário do Atleta em 2027."],["Patrocinador oficial","R$ 90 mil","Produtos nas suítes e no bar, com quatro eventos corporativos."],["Evento corporativo","R$ 30 mil","Uma diária da sala para um evento da marca."]],
+  aviso:"<b>A validar:</b> disponibilidade das suítes e da sala depende do calendário esportivo da Casa."},
+ {id:"ex",nome:"Grandes eventos hospedados",sub:"Exposição Nacional do Cavalo Árabe e outros",c:"var(--p6)",img:"assets/p-arabe.jpg",pos:"50% 50%",
+  texto:"A Casa CBH também recebe eventos de outras entidades. A Exposição Nacional do Cavalo Árabe, da ABCCA, a maior da raça na América Latina, é realizada no complexo, o antigo Helvetia Riding Center, há várias edições. A 45ª edição aconteceu de 16 a 19 de julho de 2026, com expectativa de movimentar R$ 20 milhões. O produto coloca a marca da parceira da Casa nesses eventos.",
+  fatos:[["45ª","Exposição Nacional do Cavalo Árabe em 2026"],["R$ 20 mi","em negócios esperados"],["R$ 19 mi","em negócios na edição de 2024"]],
+  publico:["Criadores e investidores da raça Árabe","Compradores e juízes internacionais","Público do agro e do cavalo","Visitantes estrangeiros"],
+  entregas:["Marca da parceira da Casa nos eventos hospedados","Placas fixas e sinalização do complexo","Espaço de ativação negociado com o organizador","Convites para clientes","Conteúdo no feed da CBH","Relatório por evento"],
+  cal:[["16 a 19/07/2026","45ª Exposição Nacional do Cavalo Árabe"],["2026","Cursos da FEI e encontros das modalidades"],["Jul/2027","46ª Exposição Nacional do Cavalo Árabe prevista"]],
+  cotas:[["Parceiro dos eventos","R$ 200 mil","Marca da parceira da Casa em todos os eventos hospedados de 2027."],["Patrocinador oficial","R$ 70 mil","Placas fixas e convites nos eventos hospedados."],["Evento","R$ 25 mil","Um evento hospedado à escolha."]],
+  aviso:"<b>A validar:</b> direitos comerciais de eventos de terceiros pertencem a cada organizador, como a ABCCA. Ativações dentro desses eventos dependem de acordo com eles."}
+];
+
+const TEMPORADA=[
+ ["Jan",[["24/01","Encontro das diretorias das modalidades","Casa CBH",["na"]]]],
+ ["Mar",[["Março","CPEDI de Paradestramento","Casa CBH",["na","te"]],["26 a 28/03","CVI 1*, 2* e 3* de Volteio","Picadeiro coberto",["ar","te"]]]],
+ ["Mai",[["Início de maio","Prêmio Hipismo Brasil","Casa CBH",["pr","ho","na"],1],["Maio","Seletiva da Juventude e Circuito Indoor","Pistas da Casa",["te","ar"]]]],
+ ["Jul",[["Julho","Exposição Nacional do Cavalo Árabe","Casa CBH",["ex","ho"],1]]],
+ ["Set",[["Setembro","Campeonato Brasileiro de Jovens Cavaleiros","Pistas da Casa",["te","ar"]]]],
+ ["Out",[["Outubro","Cursos FEI e preparação de equipes","Casa CBH",["ho","na"]]]],
+ ["Nov",[["Novembro","Internacionais e Brasileiros de fim de temporada","Casa CBH",["te","ar"],0,1]]]
+];
+
+const REELS=[
+ {nome:"A Casa e o Prêmio",sub:"Inauguração em 02/05/2026",posts:[["DX5De1-tkWE","Reel"],["DYFPE6VNMyJ","Reel"],["DX7Ce7CtJYv","Reel","35% 50%"],["DQpUMscgS56","Reel","40% 50%"],["Dey73B9txQy","Reel"],["DekqP1pNkFU","Reel"]]},
+ {nome:"Seletiva e Circuito Indoor",sub:"CSN3* Casa CBH 2026",posts:[["DYudHYDNvYR","Reel"],["DYva7x4tcd1","Reel"],["DYpNrJNtGbJ","Reel"],["DYsP-08thYp","Reel"],["DYriOSNtGHO","Reel"],["DYvGirktkEs","Reel"],["DYs5kORtxMZ","Reel","60% 50%"]]},
+ {nome:"Uma casa, várias modalidades",sub:"Salto, Volteio, Adestramento, Paraequestre e Árabe",posts:[["DdO-euzNbl8","Reel"],["DWw63ZSgWs0","Reel"],["DYsfWxntBoi","Reel","45% 50%"],["DRn1ZubDV1b","Reel"],["DRW6rwCDY_V","Reel"],["Da3PfmxtRyv","Reel"]]}
+];
+
+const ENTREGAS=[
+ ["Nome da marca no espaço ou evento",[1,1,1,1,1,0]],
+ ["Placas fixas e sinalização",[1,1,0,0,0,1]],
+ ["Pódio e premiação com a marca",[0,1,1,1,0,0]],
+ ["Hospitalidade e convites para clientes",[1,1,1,1,1,1]],
+ ["Espaço permanente de ativação",[1,0,0,0,1,0]],
+ ["Conteúdo no feed da CBH",[1,1,1,1,1,1]],
+ ["Relatório de exposição",[1,1,1,1,1,1]],
+ ["Exclusividade de segmento",[1,1,1,1,0,0]]
+];
+
+/* ===================================================================== */
+const $=s=>document.querySelector(s);
+const reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
+const byId=Object.fromEntries(PRODUTOS.map(p=>[p.id,p]));
+const short={na:"Naming",ar:"Picadeiro",pr:"Prêmio",te:"Temporada",ho:"Hospitalidade",ex:"Grandes eventos"};
+
+function tabs(list,go){const bs=[...list.children];
+const sel=i=>{bs.forEach((b,j)=>{b.setAttribute("aria-selected",String(j===i));b.tabIndex=j===i?0:-1});go(i)};
+ bs.forEach((b,i)=>{b.addEventListener("click",()=>sel(i));b.addEventListener("keydown",e=>{const d=["ArrowRight","ArrowDown"].includes(e.key)?1:["ArrowLeft","ArrowUp"].includes(e.key)?-1:0;if(d){e.preventDefault();const n=(i+d+bs.length)%bs.length;sel(n);bs[n].focus()}})});sel(0)}
+
+/* produtos */
+$("#plist").innerHTML=PRODUTOS.map((p,i)=>`<button class="pbtn" role="tab" type="button" style="--c:${p.c}"><span class="n">0${i+1}</span><span><b>${p.nome}</b><small>${p.sub} · a partir de ${p.cotas[2][1]}</small></span><span class="dot"></span></button>`).join("");
+tabs($("#plist"),i=>{const p=PRODUTOS[i];
+ $("#pcard").innerHTML=`<article class="pcard" style="--c:${p.c}">
+  <div class="pc-img"><img src="${p.img}" alt="" style="object-position:${p.pos}"><div class="pc-title"><span class="tag">0${i+1} · ${p.sub}</span><h3>${p.nome}</h3></div></div>
+  <div class="pc-body">
+   <p>${p.texto}</p>
+   <div class="pc-facts">${p.fatos.map(f=>`<div><b>${f[0]}</b><span>${f[1]}</span></div>`).join("")}</div>
+   <div class="pc-cols"><div><h4>Quem a marca encontra</h4><ul>${p.publico.map(x=>`<li>${x}</li>`).join("")}</ul></div><div><h4>Entregas possíveis</h4><ul>${p.entregas.map(x=>`<li>${x}</li>`).join("")}</ul></div></div>
+   <div><h4 style="margin:0 0 6px;font-family:var(--f-mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:${p.c};font-weight:500">Calendário</h4><div class="pc-cal">${p.cal.map(c=>`<div><span>${c[0]}</span><span>${c[1]}</span></div>`).join("")}</div></div>
+   <div><h4 style="margin:0 0 6px;font-family:var(--f-mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:${p.c};font-weight:500">Cotas</h4><div class="cotas">${p.cotas.map(c=>`<div class="cota"><b>${c[0]}</b><span class="v">${c[1]}</span><p>${c[2]}</p></div>`).join("")}</div></div>
+   ${p.aviso?`<div class="pc-warn">${p.aviso}</div>`:""}
+  </div></article>`;});
+
+/* temporada */
+let filtro=null;
+function drawSeason(){
+ $("#season").innerHTML=TEMPORADA.map(([m,evs])=>`<div class="mrow"><b${m.length>4?' class="mlong"':""}>${m}</b><div class="evs">${evs.map(([d,t,l,ps,shared,tbc])=>{const on=!filtro||ps.includes(filtro);return `<div class="ev${shared?" shared":""}${tbc?" tbc":""}" style="${on?"":"opacity:.22"}"><span class="d">${d}${l?" · "+l:""}</span><span class="t">${t}</span><span class="dots">${ps.map(x=>`<i style="--c:${byId[x].c}">${short[x]}</i>`).join("")}</span></div>`}).join("")}</div></div>`).join("");
+}
+$("#legend").innerHTML=PRODUTOS.map(p=>`<button type="button" class="lg" data-id="${p.id}" aria-pressed="false" style="all:unset;cursor:pointer"><span style="--c:${p.c}"><i></i>${short[p.id]}</span></button>`).join("");
+document.querySelectorAll("#legend .lg").forEach(b=>b.addEventListener("click",()=>{filtro=filtro===b.dataset.id?null:b.dataset.id;document.querySelectorAll("#legend .lg").forEach(x=>{x.setAttribute("aria-pressed",String(x.dataset.id===filtro));x.style.textDecoration=x.dataset.id===filtro?"underline":"none"});drawSeason()}));
+drawSeason();
+
+/* cobertura: carrossel em loop; cada card abre o post no Instagram da CBH */
+$("#evTabs").innerHTML=REELS.map(ev=>`<button type="button" role="tab" class="ev-tab"><b>${ev.nome}</b><small>${ev.sub} · ${ev.posts.length} posts</small></button>`).join("");
+const vidIc='<svg viewBox="0 0 24 24"><path d="M8 5.5v13l10.5-6.5z" fill="currentColor"/></svg>',fotoIc='<svg viewBox="0 0 24 24"><rect x="4" y="6" width="12" height="12" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M8 3.5h11a1.5 1.5 0 0 1 1.5 1.5v11" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>';
+const row=$("#reelRow");let curEv=null,paused=0,lastT=0,acc=0,inView=false;
+const card=(ev,[id,tp,pos],i,clone)=>{const n=String(i+1).padStart(2,"0"),vid=tp==="Reel";
+ return `<a class="reel" href="https://www.instagram.com/${vid?"reel":"p"}/${id}/" target="_blank" rel="noopener"${clone?' aria-hidden="true" tabindex="-1"':` aria-label="Abrir ${vid?"o Reel":"as fotos"} ${n} de ${ev.nome} no Instagram da CBH"`}><img src="assets/ig-${id}.jpg" alt="" loading="lazy" decoding="async" style="object-fit:cover;object-position:${pos||"50% 40%"}"><span class="ic" aria-hidden="true">${vid?vidIc:fotoIc}</span><span class="rc">${ev.nome}<b>${tp} ${n} ↗</b></span></a>`};
+tabs($("#evTabs"),e=>{const ev=REELS[e];
+ curEv=ev;renderRow()});
+function renderRow(){const ev=curEv;if(!ev)return;
+ const base=ev.posts.map((p,i)=>card(ev,p,i,0)).join(""),cl=ev.posts.map((p,i)=>card(ev,p,i,1)).join("");
+ row.innerHTML=base;row.dataset.n=ev.posts.length;
+ const c0=row.children[0],gap=parseFloat(getComputedStyle(row).columnGap)||14;
+ const vis=c0?Math.ceil((row.clientWidth+gap)/(c0.offsetWidth+gap)):99;
+ const loop=ev.posts.length>vis;row.dataset.loop=loop?"1":"0";
+ if(loop)row.innerHTML=base+cl;row.scrollLeft=0}
+let rzT;addEventListener("resize",()=>{clearTimeout(rzT);rzT=setTimeout(renderRow,200)});
+row.style.scrollSnapType="none";
+const hold=ms=>{paused=performance.now()+ms};
+row.addEventListener("pointerenter",()=>hold(1e9));row.addEventListener("pointerleave",()=>hold(600));
+["pointerdown","touchstart","wheel","focusin"].forEach(t=>row.addEventListener(t,()=>hold(4000),{passive:true}));
+if("IntersectionObserver" in window)new IntersectionObserver(es=>{inView=es[0].isIntersecting},{threshold:.1}).observe(row);
+function period(){if(row.dataset.loop!=="1")return 0;const c=row.children,n=+row.dataset.n||0;return n&&c[n]?c[n].offsetLeft-c[0].offsetLeft:0}
+function step(t){const dt=Math.min(64,t-(lastT||t));lastT=t;
+ if(!reduce&&inView&&t>paused&&row.dataset.loop==="1"){acc+=dt*0.045;const px=Math.floor(acc);if(px){acc-=px;row.scrollLeft+=px}}
+ const P=period();if(P>0&&row.scrollLeft>=P)row.scrollLeft-=P;
+ requestAnimationFrame(step)}
+requestAnimationFrame(step);
+
+/* investimento */
+$("#price").innerHTML=`<thead><tr><th>Produto</th><th>Naming</th><th>Patrocínio oficial</th><th>Etapa ou unidade</th></tr></thead><tbody>${PRODUTOS.map(p=>`<tr><td><span class="pn" style="--c:${p.c}"><i></i>${p.nome}</span><small>${p.sub}</small></td>${p.cotas.map(c=>`<td class="pr">${c[1]}<small>${c[0]}</small></td>`).join("")}</tr>`).join("")}</tbody>`;
+$("#deliv").innerHTML=`<thead><tr><th></th>${PRODUTOS.map(p=>`<th>${short[p.id]}</th>`).join("")}</tr></thead><tbody>${ENTREGAS.map(([n,v])=>`<tr><td>${n}</td>${v.map(x=>`<td>${x?'<span class="dot" aria-label="Incluso"></span>':'<span class="dash" aria-label="Não se aplica"></span>'}</td>`).join("")}</tr>`).join("")}</tbody>`;
+
+/* vídeo da capa */
+(function(){const v=document.getElementById("heroVid"),b=document.querySelector(".snd");if(!v)return;
+ if(reduce){v.removeAttribute("autoplay");v.pause()}
+ if(b)b.addEventListener("click",()=>{v.muted=!v.muted;if(!v.muted){v.currentTime=0;v.play().catch(()=>{})}b.textContent=v.muted?"Ativar som":"Desativar som";b.setAttribute("aria-pressed",String(!v.muted))});
+ if("IntersectionObserver" in window)new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){if(!reduce)v.play().catch(()=>{})}else v.pause()}),{threshold:.2}).observe(v)})();
+/* topo, navegação e entrada */
+const hdr=$("#top");addEventListener("scroll",()=>hdr.classList.toggle("scrolled",scrollY>40),{passive:true});
+if("IntersectionObserver" in window){
+ const links=[...document.querySelectorAll(".topnav a")];
+ const nio=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)links.forEach(a=>a.classList.toggle("on",a.getAttribute("href")==="#"+e.target.id))}),{rootMargin:"-45% 0px -50% 0px"});
+ document.querySelectorAll("section[data-sec]").forEach(s=>nio.observe(s));
+ if(!reduce){const rvs=[...document.querySelectorAll(".rv")];const vh=innerHeight;rvs.forEach(el=>{if(el.getBoundingClientRect().top>vh*.92)el.classList.add("pre")});
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.remove("pre");io.unobserve(e.target)}}),{rootMargin:"0px 0px -8% 0px"});rvs.forEach(el=>io.observe(el))}
+}
+
+noWidow(document.body);
+new MutationObserver(ms=>ms.forEach(m=>m.addedNodes.forEach(x=>{if(x.nodeType===1)noWidow(x);else if(x.nodeType===3&&x.parentElement)noWidow(x.parentElement)}))).observe(document.body,{childList:true,subtree:true});
+/* ===== movimento ===== */
+(()=>{
+ const R=matchMedia("(prefers-reduced-motion: reduce)").matches;
+ const prog=document.querySelector(".prog"),hd=document.querySelector(".top");
+ const pxs=[...document.querySelectorAll(".respiro img,.closing>img")];
+ let tick=false;
+ const onS=()=>{tick=false;const y=scrollY,h=document.documentElement.scrollHeight-innerHeight;
+  if(prog)prog.style.transform="scaleX("+(h>0?y/h:0)+")";
+  if(hd)hd.classList.toggle("slim",y>120);
+  if(!R)pxs.forEach(im=>{const r=im.parentElement.getBoundingClientRect();if(r.bottom<0||r.top>innerHeight)return;const k=(r.top+r.height/2-innerHeight/2)/innerHeight;im.style.transform="translateY("+(k*-6).toFixed(2)+"%) scale(1.12)"})};
+ addEventListener("scroll",()=>{if(!tick){tick=true;requestAnimationFrame(onS)}},{passive:true});onS();
+ if(!("IntersectionObserver" in window))return;
+ const sio=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");sio.unobserve(e.target)}}),{threshold:.08});
+ document.querySelectorAll("section[data-sec]").forEach(x=>sio.observe(x));
+ if(R)return;
+ const vh=innerHeight,below=el=>el.getBoundingClientRect().top>vh*.9;
+ const once=(els,cls,opt)=>{const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.remove(cls);e.target.dispatchEvent(new Event("shown"));io.unobserve(e.target)}}),opt||{rootMargin:"0px 0px -10% 0px"});els.forEach(el=>{if(below(el)){el.classList.add(cls);io.observe(el)}})};
+ /* títulos */
+ const hs=[...document.querySelectorAll("section:not(.cover) .h2")];
+ hs.forEach(h=>{const walk=n=>{[...n.childNodes].forEach(c=>{if(c.nodeType===3){const f=document.createDocumentFragment();c.textContent.split(/( +)/).forEach(t=>{if(!t)return;if(/^ +$/.test(t)){f.appendChild(document.createTextNode(t));return}const w=document.createElement("span");w.className="w";const i=document.createElement("span");i.textContent=t;w.appendChild(i);f.appendChild(w)});c.replaceWith(f)}else if(c.nodeType===1&&c.tagName!=="BR")walk(c)})};walk(h);h.querySelectorAll(".w>span").forEach((x,i)=>x.style.setProperty("--d",i));h.classList.remove("rv")});
+ once(hs,"pre-w");
+ /* imagens */
+ const ims=[...document.querySelectorAll("#jornada figure,#experiencia figure,.front .fi")];ims.forEach(f=>{f.classList.add("wipe");f.classList.remove("rv");f.closest(".rv")&&0});
+ once(ims,"pre-i");
+ /* cascata */
+ const gs=[...document.querySelectorAll(".ngrid,.big-side,.stats .wrap,.steps,.fronts,.rules,.layers,.asks,.plist")];
+ gs.forEach(g=>{g.classList.add("stg");[...g.children].forEach((c,i)=>{c.style.setProperty("--i",i);c.classList.remove("rv")});if(g.classList.contains("rv"))g.classList.remove("rv")});
+ once(gs,"pre-s");
+ /* contadores */
+ const nums=[...document.querySelectorAll(".big-main b,.big-side b,.ngrid b,.stats b")];
+ const run=b=>{const t=b.dataset.t||b.textContent;b.dataset.t=t;const m=t.match(/(\d{1,3}(?:\.\d{3})+|\d+)(?:,(\d+))?/);if(!m)return;const dec=m[2]?m[2].length:0;const val=parseFloat(m[1].replace(/\./g,"")+(m[2]?"."+m[2]:""));const pre=t.slice(0,m.index),suf=t.slice(m.index+m[0].length);const fmt=v=>v.toLocaleString("pt-BR",{minimumFractionDigits:dec,maximumFractionDigits:dec,useGrouping:m[1].includes(".")});const t0=performance.now(),D=1500;b.style.minWidth=b.offsetWidth+"px";const st=n=>{const p=Math.min(1,(n-t0)/D),e=1-Math.pow(1-p,4);b.textContent=pre+fmt(val*e)+suf;if(p<1)requestAnimationFrame(st);else{b.textContent=t;b.style.minWidth=""}};requestAnimationFrame(st)};
+ const nio=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){run(e.target);nio.unobserve(e.target)}}),{threshold:.6});
+ nums.forEach(b=>{if(below(b))nio.observe(b)});
+})();
+</script>
+<script>
+/* Sem palavra isolada em nenhuma linha de títulos: reduz a fonte até cada linha ter 2+ palavras */
+(function(){
+ const SEL="h1,h2,h3";
+ function segs(el){const out=[];let cur=[];const fs=parseFloat(getComputedStyle(el).fontSize);
+  (function walk(n){for(const c of n.childNodes){
+   if(c.nodeType===3){const tx=c.textContent;let i=0;for(const w of tx.split(/([\s ]+)/)){if(w.trim()){const r=document.createRange();r.setStart(c,i);r.setEnd(c,i+w.length);const b=r.getBoundingClientRect();if(b.width)cur.push(b.top)}i+=w.length}}
+   else if(c.nodeType===1){const d=getComputedStyle(c).display;if(c.tagName==="BR"||d==="block"||d==="flex"){if(cur.length)out.push(cur);cur=[]}
+    if(c.tagName!=="BR")walk(c);if(d==="block"||d==="flex"){if(cur.length)out.push(cur);cur=[]}}}})(el);
+  if(cur.length)out.push(cur);
+  return out.map(tops=>{const L=[];tops.forEach(t=>{const l=L.find(x=>Math.abs(x.t-t)<fs*.45);l?l.n++:L.push({t,n:1})});return L})}
+ function bad(el){return segs(el).some(L=>L.length>1&&L.some(l=>l.n===1))}
+ function shrink(el){const o=parseFloat(getComputedStyle(el).fontSize);let f=o,k=0;
+  while(bad(el)&&k<14&&f>o*.6){f*=.96;el.style.setProperty("font-size",f+"px","important");k++}
+  return !bad(el)}
+ function reset(el){el.style.cssText=el.dataset.lcss}
+ function fix(el){if(!el.getClientRects().length)return;if(el.dataset.lcss===undefined)el.dataset.lcss=el.style.cssText;reset(el);
+  if(!bad(el))return;
+  const steps=[[],["text-wrap"],["max-width"],["text-wrap","max-width"]];
+  for(const st of steps){reset(el);st.forEach(p=>el.style.setProperty(p,p==="text-wrap"?"wrap":"none","important"));if(!bad(el))return}
+  for(const st of steps){reset(el);st.forEach(p=>el.style.setProperty(p,p==="text-wrap"?"wrap":"none","important"));if(shrink(el))return}
+  reset(el)}
+ function run(){document.querySelectorAll(SEL).forEach(fix)}
+ let tm;addEventListener("resize",()=>{clearTimeout(tm);tm=setTimeout(run,150)});
+ (document.fonts&&document.fonts.ready?document.fonts.ready:Promise.resolve()).then(()=>{run();[400,1200,2500].forEach(t=>setTimeout(run,t))});addEventListener("load",()=>setTimeout(run,100));
+ window.__lonelyRun=run;window.__lonelyBad=bad;
+})();
+</script>
+</body>
+</html>
