@@ -198,7 +198,6 @@ p{margin:0 0 1em}
  const reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
  const mods=[...document.querySelectorAll(".mod")];
  const vids=mods.map(m=>m.querySelector("video"));
- if(matchMedia("(max-width: 820px)").matches||(navigator.connection&&navigator.connection.saveData)){vids.forEach(v=>v.src=v.getAttribute("src").replace(/\.mp4$/,"-m.mp4"))}
  vids.forEach(v=>v.addEventListener("ended",()=>{v.currentTime=0;v.play().catch(()=>{})}));
  function kick(){if(reduce)return;mods.forEach((m,i)=>{const r=m.getBoundingClientRect();if(r.top<innerHeight*.55&&r.bottom>innerHeight*.45&&vids[i].paused){vids[i].preload="auto";vids[i].play().catch(()=>{})}})}
  ["touchstart","pointerdown","keydown"].forEach(e=>addEventListener(e,kick,{passive:true}));addEventListener("scroll",kick,{passive:true});
