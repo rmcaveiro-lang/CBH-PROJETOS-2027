@@ -908,5 +908,6 @@ new MutationObserver(ms=>ms.forEach(m=>m.addedNodes.forEach(x=>{if(x.nodeType===
  window.__lonelyRun=run;window.__lonelyBad=bad;
 })();
 </script>
+<script id="lonelyPcard">(function(){var p=document.getElementById("pcard");if(!p||!window.MutationObserver)return;var t;new MutationObserver(function(){clearTimeout(t);t=setTimeout(function(){window.__lonelyRun&&window.__lonelyRun()},30)}).observe(p,{childList:true})})();</script>
 </body>
 </html>

@@ -876,5 +876,6 @@ new MutationObserver(ms=>ms.forEach(m=>m.addedNodes.forEach(x=>{if(x.nodeType===
   if(loop){const c=row.children;const P=c[n]?c[n].offsetLeft-c[0].offsetLeft:0;if(P>0&&row.scrollLeft>=P)row.scrollLeft-=P}
   requestAnimationFrame(step)}
  requestAnimationFrame(step)})();
-</script></body>
+</script><script id="lonelyPcard">(function(){var p=document.getElementById("pcard");if(!p||!window.MutationObserver)return;var t;new MutationObserver(function(){clearTimeout(t);t=setTimeout(function(){window.__lonelyRun&&window.__lonelyRun()},30)}).observe(p,{childList:true})})();</script>
+</body>
 </html>
