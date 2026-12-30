@@ -246,6 +246,9 @@ section+section{border-top:1px solid var(--line)}
 .flowrow div+div{padding-left:16px;border-left:1px solid var(--line)}
 .flowrow b{font-weight:740;font-variation-settings:"wdth" 120;text-transform:uppercase}
 .flowrow p{margin:0;color:var(--muted);font-size:15px}
+.flow3{grid-template-columns:repeat(3,minmax(0,1fr));margin-top:clamp(40px,5vw,64px)}
+.flowrow .mono{display:block}
+@media (max-width:900px){.flowrow.flow3{grid-template-columns:1fr}.flowrow.flow3 div+div{border-left:0;padding-left:0;padding-top:14px;border-top:1px solid var(--line)}}
 @media (max-width:900px){.tour{grid-template-columns:1fr 1fr}.flowrow{grid-template-columns:1fr 1fr;row-gap:16px}.flowrow div:nth-child(3){border-left:0;padding-left:0}}
 @media (max-width:560px){.tour,.dlv{grid-template-columns:1fr}.dlv div:nth-child(even){padding-left:0;border-left:0}}
 .namegrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(24px,4vw,72px);align-items:center}
@@ -652,6 +655,11 @@ section.dark,section.dark+section{border-top:0}
 
 .nums .up,.chan .up{display:block;font-style:normal;color:var(--accent);margin-top:2px}
 .digital .mono{white-space:normal}
+.netbars{display:grid;gap:12px;margin-top:16px}
+.netbars div{display:grid;grid-template-columns:1fr auto;gap:6px 12px;font-size:14px}
+.netbars b{font-weight:680}
+.netbars i{grid-column:1/-1;height:4px;background:rgba(255,255,255,.12);position:relative}
+.netbars i::after{content:"";position:absolute;inset:0 auto 0 0;width:var(--w);background:#8FB0E8}
 .chan-h{display:block;margin-top:22px;margin-bottom:6px;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
 .chan{display:grid;grid-template-columns:repeat(3,1fr);margin-top:0}
 .chan>div{padding:16px 16px 16px 0;border-bottom:1px solid var(--line);display:flex;flex-direction:column;gap:4px}
@@ -795,7 +803,7 @@ section.dark,section.dark+section{border-top:0}
         </div>
         <div class="stack rv" style="gap:18px">
           <p class="lead">O circuito mais disputado do salto brasileiro. A premiação atrai os melhores conjuntos do país e, com eles, proprietários, criadores e famílias que acompanham cada etapa.</p>
-          <p class="body">Dez etapas de março a novembro, em São Paulo, no Paraná, em Brasília e no Rio, e o TOP 10 em dezembro com os dez melhores do ano. As etapas servem de observatória para a equipe brasileira.</p>
+          <p class="body">Dez Grandes Prêmios de abril a novembro, sempre aos sábados, em São Paulo, no Paraná, em Brasília e no Rio, e o TOP 10 em dezembro com os dez melhores do ano. As etapas servem de observatória para a equipe brasileira.</p>
         </div>
       </div>
     </div>
@@ -804,26 +812,32 @@ section.dark,section.dark+section{border-top:0}
       <div class="rv">
         <h2 class="h2">Um nome. Um circuito. Um&nbsp;país.</h2>
         <p class="body" style="margin-top:18px">A marca BTG Pactual assina o circuito em todas as praças, no ranking da temporada e no TOP&nbsp;10.</p>
-        <div class="pracas"><div><span class="n" data-u="etapas">5</span><span class="mono">São Paulo</span></div><div><span class="n" data-u="etapas">2</span><span class="mono">Rio de Janeiro</span></div><div><span class="n" data-u="etapas">2</span><span class="mono">Paraná</span></div><div><span class="n" data-u="etapa">1</span><span class="mono">Brasília</span></div></div>
+        <div class="pracas"><div><span class="n" data-u="etapas">4</span><span class="mono">São Paulo</span></div><div><span class="n" data-u="etapas">2</span><span class="mono">Rio de Janeiro</span></div><div><span class="n" data-u="etapas">2</span><span class="mono">Paraná</span></div><div><span class="n" data-u="etapa">1</span><span class="mono">Brasília</span></div></div>
         <p class="stage" id="stage"></p>
+        <p class="note" style="margin-top:6px">Mais o Campeonato Brasileiro Senior Top, com sede a&nbsp;definir.</p>
         <div class="circname"><span class="mono">Naming do circuito</span><b><span>BTG Pactual</span> Senior&nbsp;Top</b></div>
       </div>
     </div>
     <div class="tour">
-      <div class="rv"><span class="h3">31/03 a 04/04</span><p>1ª etapa · 10º SHP Open, São Paulo</p></div>
-      <div class="rv"><span class="h3">21 a 25/04</span><p>2ª etapa · CSN Cidade de Curitiba</p></div>
-      <div class="rv"><span class="h3">28 a 30/05</span><p>3ª etapa · CSN Copa JK, Brasília</p></div>
-      <div class="rv"><span class="h3">09 a 13/06</span><p>4ª etapa · Equestrian Festival CSI4*, São Paulo</p></div>
-      <div class="rv"><span class="h3">30/06 a 04/07</span><p>5ª etapa · Campeonato Brasileiro, São Paulo</p></div>
-      <div class="rv"><span class="h3">01 a 07/09</span><p>6ª etapa · Aniversário do CHSA, São Paulo</p></div>
-      <div class="rv"><span class="h3">16 a 19/09</span><p>7ª etapa · CSN Copa Village Mall, Rio de Janeiro</p></div>
-      <div class="rv"><span class="h3">13 a 17/10</span><p>8ª etapa · CSN Agromen, São Paulo</p></div>
-      <div class="rv"><span class="h3">05 a 07/11</span><p>9ª etapa · 82º Aniversário da SHPR, Paraná</p></div>
-      <div class="rv"><span class="h3">17 a 21/11</span><p>10ª etapa · Final CSI2*-W, Rio de Janeiro</p></div>
-      <div class="rv"><span class="h3">15 a 19/12</span><p>TOP 10 BTG Pactual · DTC, Itatiba</p></div>
-      <div class="rv"><span class="h3">Temporada</span><p>Ranking BTG Pactual Senior Top atualizado a cada etapa</p></div>
+      <div class="rv"><span class="h3">Sáb 03/04</span><p>1ª etapa · SHP Open, São&nbsp;Paulo</p></div>
+      <div class="rv"><span class="h3">Sáb 24/04</span><p>2ª etapa · CSI-W Curitiba, Paraná</p></div>
+      <div class="rv"><span class="h3">Sáb 29/05</span><p>3ª etapa · Copa JK, Brasília</p></div>
+      <div class="rv"><span class="h3">Sáb 19/06</span><p>4ª etapa · Copa São Paulo, São&nbsp;Paulo</p></div>
+      <div class="rv"><span class="h3">Sáb 26/06</span><p>5ª etapa · Brasileiro Senior Top, sede a&nbsp;definir</p></div>
+      <div class="rv"><span class="h3">Sáb 04/09</span><p>6ª etapa · Aniversário do CHSA, São&nbsp;Paulo</p></div>
+      <div class="rv"><span class="h3">Sáb 18/09</span><p>7ª etapa · Copa Village Mall, Rio de&nbsp;Janeiro</p></div>
+      <div class="rv"><span class="h3">Sáb 16/10</span><p>8ª etapa · Agromen, São&nbsp;Paulo</p></div>
+      <div class="rv"><span class="h3">Sáb 06/11</span><p>9ª etapa · Aniversário da SHPR, Paraná</p></div>
+      <div class="rv"><span class="h3">Sáb 20/11</span><p>10ª etapa · CSI-W Rio de Janeiro, a&nbsp;final</p></div>
+      <div class="rv"><span class="h3">Dezembro</span><p>TOP 10 BTG Pactual · Doda Training Center, data a&nbsp;definir</p></div>
+      <div class="rv"><span class="h3">Temporada</span><p>Ranking BTG Pactual Senior Top atualizado a cada&nbsp;etapa</p></div>
     </div>
-    <p class="note">Calendário de referência do Salto CBH 2027. Datas sujeitas à confirmação. Nome do circuito sujeito à aprovação da CBH.</p>
+    <div class="flowrow flow3 rv">
+      <div><span class="mono">Antes</span><b>Expectativa</b><p>Chamada da etapa, histórias dos atletas, ranking atualizado e conteúdo nas redes.</p></div>
+      <div><span class="mono">Durante</span><b>Experiência</b><p>Marca na pista, premiação BTG no GP, Paddock e inserções na cobertura.</p></div>
+      <div><span class="mono">Depois</span><b>Repercussão</b><p>Melhores momentos, entrevistas, bastidores e o relatório da&nbsp;etapa.</p></div>
+    </div>
+    <p class="note">Calendário proposto pela CBH: Grandes Prêmios aos sábados, com horário previsto às 15h30. Datas, sedes e horários sujeitos à confirmação operacional e regulatória. Nome do circuito sujeito à aprovação da CBH.</p>
   </div>
 </section>
 
@@ -870,12 +884,12 @@ section.dark,section.dark+section{border-top:0}
         <div class="moments">
           <div><span class="h3">Entrega</span><p>No Prêmio Hipismo Brasil, a noite em que todo o hipismo nacional e todas as modalidades se reúnem.</p></div>
           <div><span class="h3">Quem recebe</span><p>O campeão do ranking da temporada, com o nome e o ano bordados no brasão.</p></div>
-          <div><span class="h3">Quando usa</span><p>Nas cerimônias da CBH, no TOP 10 do ano seguinte e nos eventos do BTG. Não é usada em prova.</p></div>
+          <div><span class="h3">Quando usa</span><p>Em prova, nas etapas nacionais e nos CSI, e nas cerimônias da CBH e do BTG. Quando o campeão defende o Time Brasil, veste o uniforme&nbsp;oficial.</p></div>
           <div><span class="h3">Legado</span><p>Cada campeão ganha a sua, e a galeria de casacas passa a contar a história do circuito.</p></div>
         </div>
       </div>
     </div>
-    <p class="note">Produção do bracelete, do kit de premiação e da Casaca de Honra incluída no naming. Nas etapas internacionais (CSI), o uso segue as regras de publicidade da FEI.</p>
+    <p class="note">Produção do bracelete, do kit de premiação e da Casaca de Honra incluída no naming. A casaca é registrada na CBH como casaca patrocinada, com corpo de cor única e só a gola em outra cor, e o brasão BTG respeita o limite da FEI de 80&nbsp;cm² no peito. O outro lado do peito segue livre para o patrocinador do&nbsp;atleta.</p>
   </div>
 </section>
 
@@ -961,7 +975,7 @@ section.dark,section.dark+section{border-top:0}
     <div class="stack rv">
       <span class="tag">Patrocínio com meta</span>
       <h2 class="h2">Resultado medido etapa a&nbsp;etapa.</h2>
-      <p class="body">Cada etapa termina com um relatório de relacionamento e de marca, entregue em até 15 dias. As metas de cada indicador são definidas com o BTG antes da temporada.</p>
+      <p class="body">Cada etapa termina com um relatório de relacionamento e de marca, entregue em até 15 dias. O plano de mensuração é pactuado com o BTG antes da temporada e fecha com um balanço consolidado do&nbsp;ano.</p>
     </div>
     <div class="moments rv" style="margin-top:32px">
       <div><span class="h3">Convidados</span><p>Clientes e prospects recebidos no Paddock BTG, por praça e por segmento.</p></div>
@@ -982,9 +996,21 @@ section.dark,section.dark+section{border-top:0}
           <div><b>51 mil</b><span class="mono">YouTube</span></div>
           <div><b>83 mil</b><span class="mono">Site&nbsp;cbh.org.br</span></div>
         </div>
+        <span class="mono chan-h">A rede do hipismo que amplifica o circuito</span>
+        <div class="chan">
+          <div><b>917 mil</b><span class="mono">Seguidores somados</span></div>
+          <div><b>41</b><span class="mono">Perfis</span></div>
+          <div><b>19</b><span class="mono">Estados</span></div>
+        </div>
+        <div class="netbars">
+          <div><span>Atletas de elite</span><b>583 mil</b><i style="--w:100%"></i></div>
+          <div><span>Comitês organizadores</span><b>182 mil</b><i style="--w:31%"></i></div>
+          <div><span>Federações estaduais</span><b>91 mil</b><i style="--w:16%"></i></div>
+          <div><span>CBH</span><b>61 mil</b><i style="--w:10%"></i></div>
+        </div>
         <p class="cities"><span class="mono">Onde estão os seguidores</span> <span class="ct">São Paulo 6.938</span> <span class="ct">Rio de Janeiro 2.502</span> <span class="ct">Curitiba 1.374</span> <span class="ct">Belo Horizonte 1.260</span> <span class="ct">Porto Alegre 1.133</span> <span class="ct">Campinas 1.067</span>. As mesmas praças do&nbsp;circuito.</p>
         <p class="cities"><span class="mono">Reel mais visto de 2026</span> O percurso de Stephan Barcha e Chevaux em Aachen, com 220 mil visualizações e 22 mil&nbsp;interações</p>
-        <p class="note">Fonte: Relatório CBH de 01/01 a 30/12/2026, comparado ao mesmo período de 2025 (Instagram Business, Facebook, YouTube e Google Analytics 4). Resultados orgânicos.</p>
+        <p class="note">Fonte: Relatório CBH de 01/01 a 30/12/2026, comparado ao mesmo período de 2025 (Instagram Business, Facebook, YouTube e Google Analytics 4). Resultados orgânicos. Rede do hipismo: levantamento CBH no Instagram em 29/10/2026, soma de seguidores com possível sobreposição, sem representar público único nem alcance&nbsp;garantido.</p>
       </div>
       <a class="phone rv" href="https://www.instagram.com/cbhoficial/" target="_blank" rel="noopener" aria-label="Abrir o Instagram @cbhoficial">
         <span class="ph-screen"><img class="ph-shot" src="../salto/assets/instagram-cbh.jpg" alt="Perfil @cbhoficial no Instagram com 60,1 mil seguidores" loading="lazy"></span>
@@ -1072,7 +1098,7 @@ const casaNames = ['Paddock <b>BTG Pactual</b>','Lounge <b>BTG Pactual</b>','<b>
 
 /* Circuito Senior Top 2027: etapas por praça */
 const stops = [
-  {uf:"SP",lon:-46.63,lat:-23.55,name:"São Paulo",n:5,dx:16,anchor:"start",dy:18},
+  {uf:"SP",lon:-46.63,lat:-23.55,name:"São Paulo",n:4,dx:16,anchor:"start",dy:18},
   {uf:"PR",lon:-49.27,lat:-25.43,name:"Paraná",n:2,dx:-13,anchor:"end",dy:4},
   {uf:"DF",lon:-47.88,lat:-15.79,name:"Brasília",n:1,dx:13,anchor:"start",dy:4},
   {uf:"RJ",lon:-43.2,lat:-22.9,name:"Rio de Janeiro",n:2,dx:13,anchor:"start",dy:-2}
