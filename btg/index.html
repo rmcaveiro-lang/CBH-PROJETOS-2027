@@ -648,6 +648,28 @@ section.dark,section.dark+section{border-top:0}
 /* BTG: rótulos curtos sem quebra */
 .pair span{white-space:nowrap}
 @media(max-width:560px){.reach{grid-template-columns:1fr!important}}
+
+.nums .up,.chan .up{display:block;font-style:normal;color:var(--accent);margin-top:2px}
+.digital .mono{white-space:normal}
+.chan-h{display:block;margin-top:22px;margin-bottom:6px;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.chan{display:grid;grid-template-columns:repeat(3,1fr);margin-top:0}
+.chan>div{padding:16px 16px 16px 0;border-bottom:1px solid var(--line);display:flex;flex-direction:column;gap:4px}
+.chan>div+div{padding-left:16px;border-left:1px solid var(--line)}
+.chan b{font-weight:300;font-size:clamp(24px,2.2vw,32px);line-height:1;letter-spacing:-.02em}
+.cities{margin:16px 0 0;font-size:14px;line-height:1.5;color:var(--muted)}
+.cities .mono{display:block;font-size:11px;letter-spacing:.12em;text-transform:uppercase;margin-bottom:4px}
+@media(max-width:560px){.chan{grid-template-columns:1fr}.chan>div+div{padding-left:0;border-left:0}}
+
+
+.btg-gal{margin-top:40px}
+.btg-gal>.mono{display:block;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-bottom:12px}
+.btg-gal-row{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.btg-gal-row figure{margin:0}
+.btg-gal-row img{width:100%;aspect-ratio:3/2;object-fit:cover;display:block;border-radius:2px}
+.btg-gal-row figcaption{font-size:13px;color:var(--muted);margin-top:8px}
+@media(max-width:700px){.btg-gal-row{grid-template-columns:1fr}}
+
+.cities .ct{white-space:nowrap;margin-right:14px}
 </style>
 <script>function fallbackLogo(img){var s=document.createElement("span");s.className="lg-txt";s.textContent="BTG PACTUAL";s.setAttribute("aria-label","BTG Pactual");img.replaceWith(s)}</script>
 </head>
@@ -705,7 +727,7 @@ section.dark,section.dark+section{border-top:0}
         <h2 class="h2">O BTG não compra só visibilidade. Ele cria lugar e&nbsp;benefício.</h2>
         <p class="body">Nos territórios que escolheu, o BTG soma marca, benefício para o cliente e espaço de relacionamento. O Senior Top foi desenhado no mesmo padrão, em um esporte onde o banco já está.</p>
       </div>
-      <figure class="cbh-aerial rv"><img src="../salto/assets/capa.jpg" alt="Cavaleiro de capacete saltando obstáculo no Grande Prêmio, com público ao fundo" loading="lazy" style="object-position:50% 30%"><figcaption class="cap">Circuito Senior Top · registro real</figcaption></figure>
+      <figure class="cbh-aerial rv"><img src="assets/indoor-btg-led.jpg" alt="Cavaleiro de capacete salta diante da faixa de LED BTG Pactual Wealth Management no 36º JHSF Indoor" loading="lazy" style="object-position:50% 25%"><figcaption class="cap">BTG Pactual no 36º JHSF Indoor · registro real</figcaption></figure>
     </div>
     <div class="reach rv" style="margin-top:40px">
       <div><span class="h3">Ciclismo</span><p>Master do Giro d'Italia Ride Like a Pro Brasil, La Vuelta Desafío Brasil, BTG Pactual Bike Series e a Ciclovia do Rio Pinheiros. Clientes têm desconto na inscrição com o cartão do banco.</p></div>
@@ -718,7 +740,15 @@ section.dark,section.dark+section{border-top:0}
       <div><span class="h3">Já levou clientes</span><p>Em 2022, convidados do banco acompanharam um cavaleiro profissional no reconhecimento de pista, no aquecimento e nas baias.</p></div>
       <div><span class="h3">O próximo passo</span><p>Hoje cada patrocínio é negociado clube a clube, com entregas e relatórios separados. O circuito junta tudo em uma temporada, com nome, ranking, final e um relatório só.</p></div>
     </div>
-    <p class="note">Fontes públicas: Bloomberg Línea, Máquina do Esporte, Forbes, Correio da Manhã e Diário do Rio (2022 a 2026).</p>
+    <div class="btg-gal rv">
+      <span class="mono">O BTG Pactual na pista · 36º JHSF Indoor, setembro de 2026</span>
+      <div class="btg-gal-row">
+        <figure><img src="assets/indoor-btg-obstaculo.jpg" alt="Cavaleiro de capacete salta o obstáculo azul BTG Pactual Wealth Management" loading="lazy"><figcaption>Obstáculo no percurso</figcaption></figure>
+        <figure><img src="assets/indoor-btg-faixa.jpg" alt="Cavaleiro de capacete em percurso diante da faixa BTG Pactual" loading="lazy"><figcaption>Faixas no perímetro da pista</figcaption></figure>
+        <figure><img src="assets/indoor-btg-obstaculo-frente.jpg" alt="Amazona de capacete salta o obstáculo BTG Pactual de frente" loading="lazy"><figcaption>Marca no enquadramento da transmissão</figcaption></figure>
+      </div>
+    </div>
+    <p class="note">Fontes públicas: Bloomberg Línea, Máquina do Esporte, Forbes, Correio da Manhã e Diário do Rio (2022 a 2026). Fotos: relatório de contrapartidas do BTG Pactual no 36º JHSF Indoor.</p>
   </div>
 </section>
 
@@ -866,7 +896,15 @@ section.dark,section.dark+section{border-top:0}
         <h2 class="h2">Da arena para as&nbsp;telas.</h2>
         <p class="body" style="margin-top:14px">A série BTG Pactual Senior Top acompanha atletas, cavalos e bastidores rumo ao TOP 10, publicada nos canais oficiais da CBH e pronta para os canais do banco.</p>
         <div class="digital" id="digital"></div>
-        <p class="note">Instagram @cbhoficial, janeiro a setembro de 2026.</p>
+        <span class="mono chan-h">Visualizações nos outros canais em 2026</span>
+        <div class="chan">
+          <div><b>1,88 mi</b><span class="mono">Facebook</span></div>
+          <div><b>51 mil</b><span class="mono">YouTube</span></div>
+          <div><b>83 mil</b><span class="mono">Site&nbsp;cbh.org.br</span></div>
+        </div>
+        <p class="cities"><span class="mono">Onde estão os seguidores</span> <span class="ct">São Paulo 6.938</span> <span class="ct">Rio de Janeiro 2.502</span> <span class="ct">Curitiba 1.374</span> <span class="ct">Belo Horizonte 1.260</span> <span class="ct">Porto Alegre 1.133</span> <span class="ct">Campinas 1.067</span>. As mesmas praças do&nbsp;circuito.</p>
+        <p class="cities"><span class="mono">Reel mais visto de 2026</span> O percurso de Stephan Barcha e Chevaux em Aachen, com 220 mil visualizações e 22 mil&nbsp;interações</p>
+        <p class="note">Fonte: Relatório CBH de 01/01 a 30/12/2026, comparado ao mesmo período de 2025 (Instagram Business, Facebook, YouTube e Google Analytics 4). Resultados orgânicos.</p>
       </div>
       <a class="phone rv" href="https://www.instagram.com/cbhoficial/" target="_blank" rel="noopener" aria-label="Abrir o Instagram @cbhoficial">
         <span class="ph-screen"><img class="ph-shot" src="../salto/assets/instagram-cbh.jpg" alt="Perfil @cbhoficial no Instagram com 60,1 mil seguidores" loading="lazy"></span>
@@ -926,10 +964,10 @@ section.dark,section.dark+section{border-top:0}
    ===================================================================== */
 const sponsorshipData = {
   instagram: [
-    ["60 mil","Seguidores"],
-    ["13 mi","Visualizações"],
-    ["528 mil","Interações"],
-    ["87 mil","Visitas ao perfil"]
+    ["62,1 mil","Seguidores · +17,9%"],
+    ["17,9 mi","Visualizações · +216%"],
+    ["648 mil","Interações · +371%"],
+    ["114 mil","Visitas ao perfil · +17,8%"]
   ]
 };
 

@@ -364,6 +364,19 @@ p,li,figcaption,small,span,b,summary{text-wrap:pretty}
 .mrow>b.mlong{font-size:14px;letter-spacing:.01em;white-space:nowrap;padding-top:8px}
 @media(max-width:1180px){.topnav{display:none}.hub{margin-left:auto}}
 @media(max-width:600px){.hub .hl{display:none}.hub{padding:7px 10px;margin-left:12px}.brand{gap:10px}.brand span{padding-left:10px}}
+
+.nums .up,.chan .up{display:block;font-style:normal;color:var(--accent);margin-top:2px}
+.digital .mono{white-space:normal}
+.chan-h{display:block;margin-top:22px;margin-bottom:6px;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.chan{display:grid;grid-template-columns:repeat(3,1fr);margin-top:0}
+.chan>div{padding:16px 16px 16px 0;border-bottom:1px solid var(--line);display:flex;flex-direction:column;gap:4px}
+.chan>div+div{padding-left:16px;border-left:1px solid var(--line)}
+.chan b{font-weight:300;font-size:clamp(24px,2.2vw,32px);line-height:1;letter-spacing:-.02em}
+.cities{margin:16px 0 0;font-size:14px;line-height:1.5;color:var(--muted)}
+.cities .mono{display:block;font-size:11px;letter-spacing:.12em;text-transform:uppercase;margin-bottom:4px}
+@media(max-width:560px){.chan{grid-template-columns:1fr}.chan>div+div{padding-left:0;border-left:0}}
+
+.cities .ct{white-space:nowrap;margin-right:14px}
 </style>
 </head>
 <body>
@@ -470,12 +483,20 @@ p,li,figcaption,small,span,b,summary{text-wrap:pretty}
         <h2 class="h2" style="margin-top:16px">A comunidade que acompanha cada salto.</h2>
         <p class="body" style="margin-top:16px">O Instagram oficial da CBH cobre as seletivas, os circuitos, os Brasileiros e a equipe brasileira. É ali que a marca aparece junto com o resultado.</p>
         <div class="nums">
-          <div><b>60.968</b><span class="mono">Seguidores</span></div>
-          <div><b>2,3 mi</b><span class="mono">Visualizações</span></div>
-          <div><b>209,8 mil</b><span class="mono">Contas alcançadas</span></div>
-          <div><b>74 mil</b><span class="mono">Interações</span></div>
+          <div><b>62,1 mil</b><span class="mono">Seguidores <em class="up">+17,9%</em></span></div>
+          <div><b>17,9 mi</b><span class="mono">Visualizações <em class="up">+216%</em></span></div>
+          <div><b>648 mil</b><span class="mono">Interações <em class="up">+371%</em></span></div>
+          <div><b>114 mil</b><span class="mono">Visitas ao perfil <em class="up">+17,8%</em></span></div>
         </div>
-        <p class="note">Fonte: Relatório Redes Sociais CBH, outubro de 2026. Resultados orgânicos históricos, sem promessa de desempenho futuro.</p>
+        <span class="mono chan-h">Visualizações nos outros canais em 2026</span>
+        <div class="chan">
+          <div><b>1,88 mi</b><span class="mono">Facebook</span></div>
+          <div><b>51 mil</b><span class="mono">YouTube</span></div>
+          <div><b>83 mil</b><span class="mono">Site&nbsp;cbh.org.br</span></div>
+        </div>
+        <p class="cities"><span class="mono">Onde estão os seguidores</span> <span class="ct">São Paulo 6.938</span> <span class="ct">Rio de Janeiro 2.502</span> <span class="ct">Curitiba 1.374</span> <span class="ct">Belo Horizonte 1.260</span> <span class="ct">Porto Alegre 1.133</span> <span class="ct">Campinas 1.067</span></p>
+        <p class="cities"><span class="mono">Reel mais visto de 2026</span> O percurso de Stephan Barcha e Chevaux em Aachen, com 220 mil visualizações e 22 mil&nbsp;interações</p>
+        <p class="note">Fonte: Relatório CBH de 01/01 a 30/12/2026, comparado ao mesmo período de 2025 (Instagram Business, Facebook, YouTube e Google Analytics 4). Resultados orgânicos, sem promessa de desempenho futuro.</p>
       </div>
       <a class="phone rv" href="https://www.instagram.com/cbhoficial/" target="_blank" rel="noopener" aria-label="Abrir o Instagram @cbhoficial"><img src="assets/instagram-cbh.jpg" alt="Perfil @cbhoficial no Instagram" loading="lazy" decoding="async"></a>
     </div>
