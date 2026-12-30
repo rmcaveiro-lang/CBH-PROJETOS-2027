@@ -647,6 +647,7 @@ section.dark,section.dark+section{border-top:0}
 
 /* BTG: rótulos curtos sem quebra */
 .pair span{white-space:nowrap}
+@media(max-width:1180px){.reach{grid-template-columns:1fr 1fr!important}}
 @media(max-width:560px){.reach{grid-template-columns:1fr!important}}
 
 .nums .up,.chan .up{display:block;font-style:normal;color:var(--accent);margin-top:2px}
@@ -670,6 +671,11 @@ section.dark,section.dark+section{border-top:0}
 @media(max-width:700px){.btg-gal-row{grid-template-columns:1fr}}
 
 .cities .ct{white-space:nowrap;margin-right:14px}
+
+.moments div{grid-template-columns:210px minmax(0,1fr)}
+.moments .h3{font-size:14px;white-space:nowrap}
+.reach .h3,.tour .h3{font-size:14px}
+@media(max-width:560px){.moments div{grid-template-columns:1fr;gap:4px}}
 </style>
 <script>function fallbackLogo(img){var s=document.createElement("span");s.className="lg-txt";s.textContent="BTG PACTUAL";s.setAttribute("aria-label","BTG Pactual");img.replaceWith(s)}</script>
 </head>
@@ -1188,7 +1194,8 @@ new MutationObserver(ms=>ms.forEach(m=>m.addedNodes.forEach(x=>{if(x.nodeType===
   for(const st of steps){reset(el);st.forEach(p=>el.style.setProperty(p,p==="text-wrap"?"wrap":"none","important"));if(!bad(el))return}
   for(const st of steps){reset(el);st.forEach(p=>el.style.setProperty(p,p==="text-wrap"?"wrap":"none","important"));if(shrink(el))return}
   reset(el)}
- function run(){document.querySelectorAll(SEL).forEach(fix)}
+ function eq(){[document].forEach(g=>{const hs=[...g.querySelectorAll(".moments .h3,.reach .h3,.tour .h3")];if(hs.length<2)return;const m=Math.min(...hs.map(x=>parseFloat(getComputedStyle(x).fontSize)));hs.forEach(x=>x.style.setProperty("font-size",m+"px","important"))})}
+ function run(){document.querySelectorAll(".moments .h3,.reach .h3,.tour .h3").forEach(x=>{if(x.dataset.lcss!==undefined)x.style.cssText=x.dataset.lcss});document.querySelectorAll(SEL).forEach(fix);eq()}
  let tm;addEventListener("resize",()=>{clearTimeout(tm);tm=setTimeout(run,150)});
  (document.fonts&&document.fonts.ready?document.fonts.ready:Promise.resolve()).then(()=>{run();[400,1200,2500].forEach(t=>setTimeout(run,t))});addEventListener("load",()=>setTimeout(run,100));
  window.__lonelyRun=run;window.__lonelyBad=bad;
