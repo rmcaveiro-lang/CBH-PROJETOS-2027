@@ -676,6 +676,18 @@ section.dark,section.dark+section{border-top:0}
 .moments .h3{font-size:14px;white-space:nowrap}
 .reach .h3,.tour .h3{font-size:14px}
 @media(max-width:560px){.moments div{grid-template-columns:1fr;gap:4px}}
+
+.lider-grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(24px,4vw,64px);align-items:center;margin-top:36px}
+.band-mock{margin:0;display:flex;flex-direction:column;align-items:center;gap:14px;padding:clamp(28px,4vw,56px) 16px;background:radial-gradient(120% 90% at 50% 40%,#0b2f86 0%,#001E61 55%,#00133f 100%);border-radius:4px}
+.band{position:relative;width:min(420px,100%);aspect-ratio:3.4/1;border-radius:18px;background:linear-gradient(180deg,#0a2a78 0%,#001E61 50%,#00174c 100%);box-shadow:0 18px 40px -18px rgba(0,0,0,.7),inset 0 0 0 2px rgba(255,255,255,.18),inset 0 0 0 6px rgba(0,0,0,.18);display:flex;align-items:center;justify-content:center;gap:16px;padding:0 22px}
+.band::before,.band::after{content:"";position:absolute;left:14px;right:14px;border-top:1.5px dashed rgba(255,255,255,.35)}
+.band::before{top:9px}.band::after{bottom:9px}
+.band img{height:42%;width:auto;display:block}
+.band-tag{font-family:var(--f-mono);font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#8FB0E8;white-space:nowrap}
+.band-mock figcaption{color:rgba(255,255,255,.6);font-size:11px;letter-spacing:.12em;text-transform:uppercase}
+@media(max-width:900px){.lider-grid{grid-template-columns:1fr}}
+
+.topnav a{white-space:nowrap}
 </style>
 <script>function fallbackLogo(img){var s=document.createElement("span");s.className="lg-txt";s.textContent="BTG PACTUAL";s.setAttribute("aria-label","BTG Pactual");img.replaceWith(s)}</script>
 </head>
@@ -684,7 +696,7 @@ section.dark,section.dark+section{border-top:0}
 <header class="top">
   <a class="mark" href="#capa" aria-label="BTG Pactual × CBH"><span class="lg-inpasa"><img src="assets/btg-logo-branco.svg" alt="BTG Pactual" width="2485" height="993"></span><span class="lg-x" aria-hidden="true">×</span><img class="lg-cbh" src="../salto/assets/cbh-logo-branco.png" alt="CBH"></a>
   <nav class="topnav" aria-label="Seções">
-    <a href="#btg">O BTG no esporte</a><a href="#brasil">Circuito</a><a href="#clubes">Clubes</a><a href="#lounge">Paddock BTG</a><a href="#experiencias">Experiências</a><a href="#resultado">Resultado</a><a href="#plataformas">Formatos</a>
+    <a href="#btg">O BTG</a><a href="#brasil">Circuito</a><a href="#lider">Líder</a><a href="#clubes">Clubes</a><a href="#lounge">Paddock</a><a href="#experiencias">Experiências</a><a href="#resultado">Resultado</a><a href="#plataformas">Formatos</a>
   </nav>
 </header>
 
@@ -698,7 +710,7 @@ section.dark,section.dark+section{border-top:0}
     </div>
     <div class="cv-r">
       <p class="cv-val"><span>BTG Pactual Senior Top</span> o circuito nacional de alto rendimento do salto, com o nome do BTG Pactual</p>
-      <p class="lead">Naming, relacionamento com clientes, benefício para quem tem BTG e resultado medido em cada etapa. Do primeiro Grande Prêmio ao TOP&nbsp;10.</p>
+      <p class="lead">Naming, bracelete do líder do ranking, premiação BTG em todo GP, relacionamento com clientes e resultado medido em cada etapa. Do primeiro Grande Prêmio ao TOP&nbsp;10.</p>
       <div><a class="btn" href="#plataformas">Ver formatos <i></i></a></div>
     </div>
   </div>
@@ -806,6 +818,42 @@ section.dark,section.dark+section{border-top:0}
   </div>
 </section>
 
+<!-- 04A LÍDER E PREMIAÇÃO -->
+<section id="lider" class="dark" data-sec>
+  <div class="wrap">
+    <div class="casa-head">
+      <div class="stack rv">
+        <span class="tag">A marca no campeão</span>
+        <h2 class="h2">Quem lidera o ranking veste&nbsp;BTG.</h2>
+      </div>
+      <p class="body rv">Como a lycra amarela do líder no circuito mundial de surfe, o Bracelete BTG Pactual identifica o líder do ranking em todas as provas do Senior Top. O público reconhece quem está na frente, a transmissão mostra, e a marca acompanha o atleta da pista ao pódio.</p>
+    </div>
+    <div class="lider-grid">
+      <figure class="band-mock rv" aria-label="Conceito do Bracelete BTG Pactual do líder do ranking">
+        <div class="band"><span class="band-tag">Líder</span><img src="assets/btg-logo-branco.svg" alt="BTG Pactual" width="2485" height="993"><span class="band-tag">Senior Top</span></div>
+        <figcaption class="mono">Bracelete do líder · conceito ilustrativo</figcaption>
+      </figure>
+      <div class="moments rv">
+        <div><span class="h3">Quem usa</span><p>O líder do ranking BTG Pactual Senior Top, em todas as provas da etapa seguinte, até o TOP 10.</p></div>
+        <div><span class="h3">Quando troca</span><p>A cada etapa o ranking é atualizado e o bracelete passa para o novo líder, em uma entrega no pódio do GP.</p></div>
+        <div><span class="h3">Onde aparece</span><p>No braço do atleta na pista, na transmissão, nas fotos oficiais e nos posts da CBH sobre o ranking.</p></div>
+        <div><span class="h3">O campeão</span><p>No TOP 10, o campeão do ranking recebe o bracelete definitivo da temporada.</p></div>
+      </div>
+    </div>
+    <div class="stack rv" style="margin-top:56px">
+      <h3 class="h2" style="font-size:clamp(24px,2.6vw,38px)">Todo GP do Senior Top termina com a premiação&nbsp;BTG.</h3>
+      <p class="body">Em cada Grande Prêmio do circuito, o pódio recebe um kit com a identidade BTG Pactual. É a marca nas fotos que o atleta, o proprietário e a imprensa guardam, e a evidência que vai para o relatório de cada etapa.</p>
+    </div>
+    <div class="reach rv" style="margin-top:28px">
+      <div><span class="h3">Troféu</span><p>Troféu BTG Pactual Senior Top para os colocados do GP de cada etapa.</p></div>
+      <div><span class="h3">Bonés</span><p>Bonés BTG Pactual para os atletas no pódio e na volta de honra.</p></div>
+      <div><span class="h3">Capa do cavalo</span><p>Capa com o logo BTG Pactual para o cavalo vencedor na premiação.</p></div>
+      <div><span class="h3">Manta do cavalo</span><p>Manta com o logo BTG Pactual para os cavalos premiados no GP.</p></div>
+    </div>
+    <p class="note">Produção do bracelete e do kit de premiação incluída no naming. Nas etapas internacionais (CSI), o uso segue as regras de publicidade da FEI e é validado com a CBH e o comitê da etapa.</p>
+  </div>
+</section>
+
 <!-- 04B JUNTO COM OS CLUBES -->
 <section id="clubes" data-sec>
   <div class="wrap">
@@ -895,6 +943,7 @@ section.dark,section.dark+section{border-top:0}
       <div><span class="h3">Contas e negócios</span><p>Novas contas e reuniões abertas com o código BTG Pactual Senior Top, medidas pelo banco.</p></div>
       <div><span class="h3">Benefício usado</span><p>Clientes que ativaram o benefício do cartão BTG no circuito.</p></div>
       <div><span class="h3">Marca na pista</span><p>Tempo de marca nas transmissões dos GPs e presença nas fotos oficiais.</p></div>
+      <div><span class="h3">Marca no pódio</span><p>Fotos do bracelete do líder e do kit de premiação BTG em cada GP, com o alcance das publicações.</p></div>
       <div><span class="h3">Conteúdo</span><p>Alcance e visualizações da série do circuito nos canais da CBH e do BTG.</p></div>
     </div>
     <div class="screens" style="margin-top:56px">
@@ -1006,14 +1055,14 @@ const stops = [
 
 /* Investimento */
 const platforms = [
-  {name:"Naming do circuito", price:"R$ 3 milhões", short:"R$ 3 mi", per:"temporada\u00a02027", idea:"O BTG Pactual dá nome ao circuito nacional de alto rendimento do salto, nas 10 etapas, no ranking e no TOP 10.", items:["BTG Pactual Senior Top","Nome nas 10 etapas e no TOP 10","Ranking da temporada","Placas no Grande Prêmio de cada etapa","Comunicação oficial CBH","Série de conteúdo da temporada"]},
+  {name:"Naming do circuito", price:"R$ 3 milhões", short:"R$ 3 mi", per:"temporada\u00a02027", idea:"O BTG Pactual dá nome ao circuito nacional de alto rendimento do salto, nas 10 etapas, no ranking e no TOP 10.", items:["BTG Pactual Senior Top","Nome nas 10 etapas e no TOP 10","Bracelete BTG do líder do ranking","Premiação BTG em todo GP: troféu, bonés, capa e manta","Placas no Grande Prêmio de cada etapa","Comunicação oficial CBH e série de conteúdo"]},
   {name:"Paddock BTG por etapa", price:"R$ 350 mil", per:"por etapa", idea:"Espaço de relacionamento com vista para a pista em uma etapa escolhida pelo banco, com experiência proprietária. Operado pelo comitê da etapa, com repasse da hospitalidade incluído no valor.", items:["Espaço com vista para a pista","Hospitalidade e anfitriões","Uma experiência proprietária","Identidade BTG no espaço","Relatório da etapa"]},
-  {name:"Plataforma BTG Pactual Senior Top", full:true, price:"R$ 4,8 milhões", short:"R$ 4,8 mi", per:"temporada\u00a02027", idea:"Naming do circuito com Paddock BTG em 6 eventos (uma etapa em cada estado, o Brasileiro e o TOP 10), operados com os comitês, Bônus BTG Pactual na premiação de cada etapa, as quatro experiências e um relatório único.", items:["Naming do circuito e do ranking","Paddock BTG em 6 eventos, com os comitês","Bônus BTG Pactual na premiação","Quatro experiências proprietárias","Benefício para clientes do cartão BTG","TOP 10 BTG com noite de encerramento","Relatório único com os patrocínios em clubes"]}
+  {name:"Plataforma BTG Pactual Senior Top", full:true, price:"R$ 4,8 milhões", short:"R$ 4,8 mi", per:"temporada\u00a02027", idea:"Naming do circuito com Paddock BTG em 6 eventos (uma etapa em cada estado, o Brasileiro e o TOP 10), operados com os comitês, Bônus BTG Pactual na premiação de cada etapa, as quatro experiências e um relatório único.", items:["Naming do circuito e do ranking","Bracelete do líder e premiação BTG em todo GP","Paddock BTG em 6 eventos, com os comitês","Bônus BTG Pactual na premiação","Quatro experiências proprietárias","Benefício para clientes do cartão BTG","TOP 10 BTG com noite de encerramento","Relatório único com os patrocínios em clubes"]}
 ];
 
 const delivCols = ["Naming","1 etapa","360º"];
 const deliv = [
-  ["Naming do circuito e do ranking",2,0,2],["Nome nas 10 etapas e no TOP 10",2,0,2],["Placas no GP de cada etapa",2,0,2],
+  ["Naming do circuito e do ranking",2,0,2],["Nome nas 10 etapas e no TOP 10",2,0,2],["Placas no GP de cada etapa",2,0,2],["Bracelete BTG do líder do ranking",2,0,2],["Kit de premiação BTG em todo GP",2,0,2],
   ["Paddock BTG",0,2,2],["Experiência proprietária",0,2,2],["Benefício para clientes do cartão BTG",1,1,2],
   ["Noite do TOP 10 BTG",1,0,2],["Bônus BTG Pactual na premiação",1,0,2],["Patrocínios em clubes no mesmo relatório",1,0,2],["Série de conteúdo",2,1,2],["Redes e site CBH",2,2,2],["Relatório de resultado",1,2,2]
 ];
