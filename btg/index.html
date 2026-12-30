@@ -692,6 +692,9 @@ section.dark,section.dark+section{border-top:0}
 .casaca-grid{margin-top:64px;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr)}
 .casaca-mock{margin:0;display:flex;flex-direction:column;align-items:center;gap:10px;background:radial-gradient(110% 80% at 50% 35%,#0d1a3d 0%,#070b16 70%);border-radius:4px;padding:24px 16px}
 .casaca-mock svg{width:min(360px,100%);height:auto;display:block}
+.casaca-foto{padding:0;background:none;align-items:stretch}
+.casaca-foto img{width:100%;height:auto;display:block;border-radius:4px;object-fit:cover}
+.casaca-foto figcaption{text-align:left}
 .casaca-mock figcaption{color:rgba(255,255,255,.6);font-size:11px;letter-spacing:.12em;text-transform:uppercase}
 @media(max-width:900px){.casaca-grid{grid-template-columns:1fr}}
 </style>
@@ -857,57 +860,9 @@ section.dark,section.dark+section{border-top:0}
       <div><span class="h3">Manta do cavalo</span><p>Manta com o logo BTG Pactual para os cavalos premiados no GP.</p></div>
     </div>
     <div class="lider-grid casaca-grid">
-      <figure class="casaca-mock rv">
-        <svg class="casaca" viewBox="0 0 400 470" role="img" aria-label="Conceito da Casaca de Honra BTG Pactual: casaca de hipismo azul BTG com gola azul-claro e brasão bordado no peito, em um cabide" xmlns="http://www.w3.org/2000/svg">
-  <defs>
-    <radialGradient id="cgSpot" cx="50%" cy="38%" r="62%"><stop offset="0" stop-color="#1b3f9a" stop-opacity=".55"/><stop offset=".55" stop-color="#0c1f55" stop-opacity=".25"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient>
-    <linearGradient id="cgBody" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#000c2e"/><stop offset=".22" stop-color="#001c58"/><stop offset=".5" stop-color="#03256d"/><stop offset=".78" stop-color="#001c58"/><stop offset="1" stop-color="#000c2e"/></linearGradient>
-    <linearGradient id="cgLapel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a2c7e"/><stop offset="1" stop-color="#011a55"/></linearGradient>
-    <linearGradient id="cgCollar" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b7cdf2"/><stop offset="1" stop-color="#7f9fdc"/></linearGradient>
-    <radialGradient id="cgBtn" cx="35%" cy="35%" r="70%"><stop offset="0" stop-color="#e9eefb"/><stop offset=".6" stop-color="#9fb2d8"/><stop offset="1" stop-color="#5d6f99"/></radialGradient>
-  </defs>
-  <rect width="400" height="470" fill="url(#cgSpot)"/>
-  <!-- cabide -->
-  <path d="M200 18c-10 0-16 7-16 15 0 6 4 10 10 13l6 3v18" fill="none" stroke="#c9d2e6" stroke-width="3" stroke-linecap="round"/>
-  <path d="M200 66 L112 112 Q104 117 112 119 L288 119 Q296 117 288 112 Z" fill="none" stroke="#c9d2e6" stroke-width="3" stroke-linejoin="round"/>
-  <!-- mangas -->
-  <path d="M122 112 Q104 120 100 150 L84 330 Q86 340 98 341 L118 343 Q124 342 125 334 L142 176 Z" fill="url(#cgBody)"/>
-  <path d="M278 112 Q296 120 300 150 L316 330 Q314 340 302 341 L282 343 Q276 342 275 334 L258 176 Z" fill="url(#cgBody)"/>
-  <!-- punhos -->
-  <path d="M85 316 L125 320 L124 334 Q122 342 116 342 L98 341 Q86 340 84 330 Z" fill="url(#cgCollar)" opacity=".9"/>
-  <path d="M315 316 L275 320 L276 334 Q278 342 284 342 L302 341 Q314 340 316 330 Z" fill="url(#cgCollar)" opacity=".9"/>
-  <!-- corpo -->
-  <path d="M122 112 L170 94 Q200 106 230 94 L278 112 L262 176 Q266 260 270 352 L274 432 Q240 446 205 440 L200 392 L195 440 Q160 446 126 432 L130 352 Q134 260 138 176 Z" fill="url(#cgBody)"/>
-  <!-- costuras de cintura -->
-  <path d="M160 200 Q158 280 164 380" fill="none" stroke="#000" stroke-opacity=".28" stroke-width="1.5"/>
-  <path d="M240 200 Q242 280 236 380" fill="none" stroke="#000" stroke-opacity=".28" stroke-width="1.5"/>
-  <!-- lapelas -->
-  <path d="M170 94 L200 262 L186 200 L150 150 L164 132 L158 118 Z" fill="url(#cgLapel)" stroke="#3a62c0" stroke-opacity=".7" stroke-width="1.2"/>
-  <path d="M230 94 L200 262 L214 200 L250 150 L236 132 L242 118 Z" fill="url(#cgLapel)" stroke="#3a62c0" stroke-opacity=".7" stroke-width="1.2"/>
-  <!-- gola azul-claro -->
-  <path d="M170 94 Q200 108 230 94 L242 118 L236 132 Q200 120 164 132 L158 118 Z" fill="url(#cgCollar)"/>
-  <path d="M200 106 L186 200 L200 262 L214 200 Z" fill="#f3f5fa"/>
-  <path d="M200 106 L192 140 L200 152 L208 140 Z" fill="#dfe5f2"/>
-  <!-- alfinete de plastron -->
-  <g transform="translate(200 176)"><circle r="5.2" fill="#d9b45a" stroke="#8a6a22" stroke-width=".8"/><circle r="2.2" fill="#8FB0E8"/></g>
-  <!-- botões -->
-  <g fill="url(#cgBtn)" stroke="#2c3b63" stroke-width=".8"><circle cx="200" cy="284" r="6"/><circle cx="200" cy="318" r="6"/><circle cx="200" cy="352" r="6"/></g>
-  <!-- bolsos -->
-  <path d="M146 362 L188 364" stroke="#00133f" stroke-width="3" stroke-linecap="round"/>
-  <path d="M254 362 L212 364" stroke="#00133f" stroke-width="3" stroke-linecap="round"/>
-  <!-- brasão bordado -->
-  <g transform="translate(236 214)">
-    <path d="M-22 -24 H22 V8 Q22 24 0 32 Q-22 24 -22 8 Z" fill="#001E61" stroke="#8FB0E8" stroke-width="1.6"/>
-    <path d="M-18 -20 H18 V7 Q18 20 0 27 Q-18 20 -18 7 Z" fill="none" stroke="#8FB0E8" stroke-width=".6" stroke-dasharray="2 1.6"/>
-    <image href="assets/btg-logo-branco.svg" x="-16" y="-14" width="32" height="12.8"/>
-    <text x="0" y="12" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="5.2" letter-spacing=".6" fill="#8FB0E8">CAMPEÃO</text>
-    <text x="0" y="19" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="4.4" letter-spacing=".4" fill="#c9d6f2">2027</text>
-  </g>
-  <!-- bordado no punho -->
-  <text x="296" y="333" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="4.2" letter-spacing=".4" fill="#00133f" transform="rotate(-3 296 333)">SENIOR TOP</text>
-</svg>
-
-        <figcaption class="mono">Casaca de Honra · conceito ilustrativo</figcaption>
+      <figure class="casaca-mock casaca-foto rv">
+        <img src="assets/casaca-honra-barcha.jpg" alt="Stephan Barcha em prova em Aachen 2026, com a casaca simulada em azul BTG, gola azul-claro e brasão BTG Pactual Campeão 2027 no peito" loading="lazy" width="1000" height="1250">
+        <figcaption class="mono">Casaca de Honra · simulação sobre foto real de Stephan Barcha em Aachen&nbsp;2026</figcaption>
       </figure>
       <div class="stack rv" style="gap:18px">
         <h3 class="h2" style="font-size:clamp(24px,2.6vw,38px)">A Casaca de Honra é do campeão do&nbsp;ano.</h3>
